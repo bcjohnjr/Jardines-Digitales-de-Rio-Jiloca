@@ -1,0 +1,11 @@
+site_id,population_working_estimate_UNVERIFIED,site_IT_MW_exact_4p6kW_person,site_server_IT_budget_kW,GB300_NVL72_racks_whole,B300_GPUs_whole,GB300_rack_IT_nameplate_kW,other_IT_reserved_kW,unassigned_server_budget_kW,B300_model
+cella,2702,12.4292,11186.28,84,6048,11088.0,1242.92,98.28,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+villarquemado,901,4.1446,3730.14,28,2016,3696.0,414.46,34.14,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+santa_eulalia,1004,4.6184,4156.56,31,2232,4092.0,461.84,64.56,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+torremocha_group,432,1.9872,1788.48,13,936,1716.0,198.72,72.48,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+villafranca,290,1.334,1200.6,9,648,1188.0,133.4,12.6,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+monreal,2578,11.8588,10672.92,80,5760,10560.0,1185.88,112.92,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+torrijo,501,2.3046,2074.14,15,1080,1980.0,230.46,94.14,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+caminreal,606,2.7876,2508.84,19,1368,2508.0,278.76,0.84,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+fuentes_claras,428,1.9688,1771.92,13,936,1716.0,196.88,55.92,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"
+calamocha,4655,21.413,19271.7,145,10440,19140.0,2141.3,131.7,"Liquid-cooled GB300 NVL72, 72 B300 GPUs per 132kW rack, 10pct IT reserve; OEM supply 40C target"

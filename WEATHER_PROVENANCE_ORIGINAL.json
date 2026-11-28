@@ -1,0 +1,927 @@
+{
+  "source": "Open-Meteo Historical Weather API, ECMWF ERA5-Seamless reanalysis",
+  "api_base": "https://archive-api.open-meteo.com/v1/archive",
+  "model": "era5_seamless",
+  "important": "NOT direct station measurements. ERA5-Seamless uses ERA5-Land for near-surface thermo fields and coarser ERA5 for wind and solar; same grid may serve multiple nearby nodes.",
+  "years": [
+    2010,
+    2025
+  ],
+  "timezone": "UTC, no daylight-saving gap or repeat",
+  "wind_speed_units": "m/s",
+  "temperature_units": "C",
+  "shortwave_energy_conversion": "Each hourly mean W/m2 divided by 1000 gives kWh/m2 for that hour",
+  "heating_degree_hours": "sum(max(0,18 - T_C)) per hour; reference screening ONLY",
+  "cooling_degree_hours": "sum(max(0,T_C - 24)) per hour; reference screening ONLY",
+  "sampling": "10 representative Jiloca site points plus Mora town-centre gas comparator proxy, not actual parcel site",
+  "variables": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "dew_point_2m",
+    "wet_bulb_temperature_2m",
+    "precipitation",
+    "snowfall",
+    "wind_speed_10m",
+    "wind_speed_100m",
+    "wind_direction_100m",
+    "shortwave_radiation",
+    "direct_normal_irradiance",
+    "diffuse_radiation",
+    "cloud_cover",
+    "soil_temperature_0_to_7cm",
+    "soil_moisture_0_to_7cm",
+    "et0_fao_evapotranspiration",
+    "vapour_pressure_deficit"
+  ],
+  "site_coordinates_from": "Jiloca ten-site working model, with Mora town-centre proxy",
+  "download_requests": [
+    {
+      "site_id": "cella",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "cella",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.45&longitude=-1.283333&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villarquemado",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.51768&longitude=-1.26768&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "santa_eulalia",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5667&longitude=-1.3167&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torremocha_group",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.5905&longitude=-1.2971&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "villafranca",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.694167&longitude=-1.346111&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "monreal",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.789444&longitude=-1.353611&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "torrijo",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.825&longitude=-1.337778&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "caminreal",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.838611&longitude=-1.320833&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "fuentes_claras",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.863611&longitude=-1.323611&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "calamocha",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.916667&longitude=-1.3&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2010,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2010-01-01&end_date=2010-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2011,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2011-01-01&end_date=2011-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2012,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2012-01-01&end_date=2012-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2013,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2013-01-01&end_date=2013-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2014,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2014-01-01&end_date=2014-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2015,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2016,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2017,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2018,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2019,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2020,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2021,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2022,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2023,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2024,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    },
+    {
+      "site_id": "mora_proxy",
+      "year": 2025,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.683&longitude=-3.767&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwet_bulb_temperature_2m%2Cprecipitation%2Csnowfall%2Cwind_speed_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation%2Ccloud_cover%2Csoil_temperature_0_to_7cm%2Csoil_moisture_0_to_7cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit&models=era5_seamless&timezone=UTC&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm&cell_selection=land"
+    }
+  ],
+  "limitations": [
+    "Not a measured AEMET station dataset; validate local bias using AEMET before journal submission",
+    "At ~9-25 km effective source resolution, nearby site weather and wind can be identical",
+    "No turbine power curve, PV system losses, heating network, pond temperatures or heat-pump COP computed",
+    "No ocean/seaweed farm weather; inland Mora/Jiloca data cannot represent coastal cultivation",
+    "Some site coordinates are town-centre/representative estimates, not surveyed site coordinates"
+  ],
+  "citation": "Hersbach et al. (2020), The ERA5 global reanalysis, QJRMS; Muñoz-Sabater et al. (2021), ERA5-Land; Open-Meteo Historical Weather API documentation. Verify citation format in manuscript."
+}

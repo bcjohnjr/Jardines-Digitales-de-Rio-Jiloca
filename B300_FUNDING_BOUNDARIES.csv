@@ -1,0 +1,7 @@
+scenario,funding_boundary,annual_eur,annual_eur_with_15pct_contingency,contingency_fraction,source
+COMMUNITY_FIRST,community_programme_direct,56056290.06,64464733.57,0.15,V4 conditional cost snapshot / separated capital and OPEX classes; excludes GPU CAPEX and several farm costs
+COMMUNITY_FIRST,community_plus_25pct_shared_energy,112231277.6,129065969.24,0.15,V4 conditional cost snapshot / separated capital and OPEX classes; excludes GPU CAPEX and several farm costs
+COMMUNITY_FIRST,all_known_network_cost,253156567.82,291130053.0,0.15,V4 conditional cost snapshot / separated capital and OPEX classes; excludes GPU CAPEX and several farm costs
+COMMERCIAL_GREENHOUSE_EXPANSION,community_programme_direct,64987109.64,74735176.09,0.15,V4 conditional cost snapshot / separated capital and OPEX classes; excludes GPU CAPEX and several farm costs
+COMMERCIAL_GREENHOUSE_EXPANSION,community_plus_25pct_shared_energy,121484608.8,139707300.12,0.15,V4 conditional cost snapshot / separated capital and OPEX classes; excludes GPU CAPEX and several farm costs
+COMMERCIAL_GREENHOUSE_EXPANSION,all_known_network_cost,263954119.66,303547237.6,0.15,V4 conditional cost snapshot / separated capital and OPEX classes; excludes GPU CAPEX and several farm costs

@@ -1,0 +1,54 @@
+{
+  "water": {
+    "design": "sealed liquid IT loop; non-evaporative dryer air heat sink and closed-circuit PVT/night radiation; no routine river withdrawals or discharges for cooling",
+    "evaporative_cooling_enabled": false,
+    "routine_cooling_water_withdrawal_m3_per_year_assumed": 0.0,
+    "routine_cooling_water_consumption_m3_per_year_assumed": 0.0,
+    "routine_cooling_evaporation_m3_per_year_assumed": 0.0,
+    "closed_loop_initial_fill_maintenance_flush_leak_makeup_m3_per_year": null,
+    "other_data_centre_site_water_inputs_m3_per_year": null,
+    "total_EU_W_IN_m3_per_year": null,
+    "data_centre_WUE_L_per_kWh": null,
+    "measured_operating_facility": false,
+    "claim_permitted_at_research_stage": "MODELLED ZERO ROUTINE EVAPORATIVE COOLING-WATER CONSUMPTION; NOT AN AUDITED ZERO WUE OR ZERO TOTAL WATER USE CLAIM"
+  },
+  "energy_summary": [
+    {
+      "scenario": "COMMUNITY_FIRST",
+      "IT_kW_per_resident": 4.6,
+      "modeled_cooling_routine_consumptive_water_m3_per_year": 0.0,
+      "modeled_cooling_routine_withdrawal_m3_per_year": 0.0,
+      "whole_data_centre_WUE_L_per_kWh": "UNKNOWN; OTHER SITE WATER AND INITIAL FILL NOT METERED",
+      "community_greenhouse_aquaculture_water_scope": "SEPARATE; >0",
+      "annual_avg_grid_import_GWh": 108.916,
+      "annual_avg_grid_export_GWh": 467.791,
+      "annual_avg_NET_grid_export_GWh": 358.875,
+      "years_net_grid_exporter": 16,
+      "years_evaluated": 16,
+      "net_locally_powered_annual_modelled_16year_mean_condition": true,
+      "all_16_historical_years_net_export_condition": true,
+      "site_specific_locally_powered_status": "UNKNOWN (network model cannot certify individual node)",
+      "grid_import_emissions_not_cancelled_by_export": true,
+      "audited_claim_status": "NOT AUDITED; DESIGN SCENARIO ONLY"
+    },
+    {
+      "scenario": "COMMERCIAL_GREENHOUSE_EXPANSION",
+      "IT_kW_per_resident": 4.6,
+      "modeled_cooling_routine_consumptive_water_m3_per_year": 0.0,
+      "modeled_cooling_routine_withdrawal_m3_per_year": 0.0,
+      "whole_data_centre_WUE_L_per_kWh": "UNKNOWN; OTHER SITE WATER AND INITIAL FILL NOT METERED",
+      "community_greenhouse_aquaculture_water_scope": "SEPARATE; >0",
+      "annual_avg_grid_import_GWh": 120.219,
+      "annual_avg_grid_export_GWh": 458.017,
+      "annual_avg_NET_grid_export_GWh": 337.798,
+      "years_net_grid_exporter": 16,
+      "years_evaluated": 16,
+      "net_locally_powered_annual_modelled_16year_mean_condition": true,
+      "all_16_historical_years_net_export_condition": true,
+      "site_specific_locally_powered_status": "UNKNOWN (network model cannot certify individual node)",
+      "grid_import_emissions_not_cancelled_by_export": true,
+      "audited_claim_status": "NOT AUDITED; DESIGN SCENARIO ONLY"
+    }
+  ],
+  "research_only": true
+}

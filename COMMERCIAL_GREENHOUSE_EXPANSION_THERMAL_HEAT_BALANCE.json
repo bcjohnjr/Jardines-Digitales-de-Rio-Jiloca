@@ -1,0 +1,32 @@
+{
+  "potable_booster_electricity_MWh_per_year": 4123.740658258928,
+  "potable_storage_60C_target_is_not_equivalent_to_55C_GPU_return": true,
+  "useful_heat_MWh_per_year": 238039.01539821853,
+  "requested_heat_MWh_per_year": 275876.2939039766,
+  "unserved_heat_MWh_per_year": 37837.27850575808,
+  "thermal_frac_served": 0.8628469377694048,
+  "heat_pump_electricity_MWh_per_year": 0.0,
+  "heat_delivery_temperature_feasibility": "NOT VALIDATED: 55C rack return, exchanger approach, distribution losses and end-use minimum temperatures require site design",
+  "free_vehicle_charging_MWh_per_year": 12940.046000000002,
+  "total_electricity_MWh_per_year": 706355.7311504943,
+  "yearly_thermal_breakdown_served_MWh": {
+    "hot_water": 9429.620305218752,
+    "space_heat": 49899.08046665696,
+    "digester": 3959.999999999999,
+    "alfalfa_drying": 24035.000000000007,
+    "digestate_drying": 13200.000000000004,
+    "other_drying": 3850.000000000001,
+    "greenhouse": 117171.98278390695,
+    "aquaculture": 16493.331842435888
+  },
+  "yearly_thermal_breakdown_unserved_MWh": {
+    "hot_water": 0.0,
+    "space_heat": 0.0,
+    "digester": 0.0,
+    "alfalfa_drying": 0.0,
+    "digestate_drying": 0.0,
+    "other_drying": 0.0,
+    "greenhouse": 29545.268534094175,
+    "aquaculture": 8292.009971663898
+  }
+}

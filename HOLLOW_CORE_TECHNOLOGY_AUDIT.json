@@ -1,0 +1,21 @@
+{
+  "solid_fibre_speed_km_s_screen": 200000.0,
+  "hollow_trial_equivalent_speed_km_s": 293725.9475218659,
+  "reported_trial_distance_km": 1007.48,
+  "reported_trial_oneway_ms": 3.43,
+  "reported_trial_bidirectional_terabits_per_second_each_direction": 64,
+  "reported_trial_gross_both_directions_Tbps": 128,
+  "theoretical_solid_delay_over_trial_ms": 5.0374,
+  "propagation_speed_increase_pct": 46.86297376093294,
+  "propagation_delay_reduction_pct": 31.909318299122567,
+  "mean_conceptual_A_span_km": 13.9937399,
+  "tested_proof_of_product_in_Jiloca": false,
+  "Jiloca_fibre_routes_surveyed": false,
+  "capacity_change_from_fibre_alone": false,
+  "measured_model_training_speedup": null,
+  "source_urls": [
+    "https://en.ncsti.gov.cn/Latest/news/202611/t20261111_262697.html",
+    "https://www.cctvplus.com/news/20261108/8507396.shtml",
+    "https://www.zte.com.cn/global/about/magazine/zte-technologies/2026/special-topic--full-band-otn-/special-topic--full-band-otn/application-outlook-for-terabit-hollow-core-fiber-optical-transp.html"
+  ]
+}

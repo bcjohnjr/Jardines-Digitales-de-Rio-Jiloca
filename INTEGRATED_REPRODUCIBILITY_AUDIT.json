@@ -1,0 +1,72 @@
+{
+  "model": "Recovered V8 weather-driven 10-site dispatch, amended V9 with compliant-hot-water electric booster and unused-biogas methane-slip accounting",
+  "weather": "Open-Meteo ECMWF ERA5-Seamless hourly 2010–2025 UTC; reanalysis not field measurements",
+  "scope": "idealized shared-bus electric dispatch, ten site-weighted loads/heat, no verified node-to-node transmission constraints",
+  "population_v8": 14097,
+  "population_v6_predecessor": 14108,
+  "population_discrepancy_note": "11-person discrepancy: Caminreal 606 in recovered V8 vs 617 in V6. Keep V8 as source case; independent official population verification required.",
+  "water_samples_observed": 411,
+  "water_samples_surface": 359,
+  "water_samples_groundwater": 52,
+  "water_role": "environmental baseline; NOT GPU coolant input or river extraction evidence",
+  "cases": [
+    {
+      "scenario": "COMMUNITY_FIRST",
+      "provisional_population": 14097,
+      "planned_IT_MW": 64.8462,
+      "generation_GWh_year": 1235.6081534142475,
+      "load_GWh_year": 687.146602703345,
+      "grid_import_GWh_year": 108.91602241948125,
+      "grid_export_GWh_year": 467.79105765552185,
+      "curtailment_GWh_year": 172.24614547860313,
+      "backup_electricity_GWh_year": 0.50972714804125,
+      "unused_biogas_MWh_fuel_year": 8181.765585,
+      "potable_electric_booster_GWh_year": 4.123740658258928,
+      "direct_heat_GWh_year": 153.82919608111496,
+      "heat_shortfall_GWh_year": 0.00042423420366944064,
+      "selected_sector_comparator_tCO2e_year": 303038.86182299,
+      "project_partial_lifecycle_tCO2e_year": 53454.7632906525,
+      "selected_sector_avoided_tCO2e_year": 249584.0985323375,
+      "selected_sector_reduction_pct": 82.3604263264834,
+      "status": "SIMULATED SCENARIO; NOT A VERIFIED TERRITORIAL INVENTORY"
+    },
+    {
+      "scenario": "COMMERCIAL_GREENHOUSE_EXPANSION",
+      "provisional_population": 14097,
+      "planned_IT_MW": 64.8462,
+      "generation_GWh_year": 1235.6081534142475,
+      "load_GWh_year": 713.5366883282219,
+      "grid_import_GWh_year": 120.21851848636813,
+      "grid_export_GWh_year": 458.0167225556662,
+      "curtailment_GWh_year": 166.83332052043815,
+      "backup_electricity_GWh_year": 0.5807237213987501,
+      "unused_biogas_MWh_fuel_year": 8181.765585,
+      "potable_electric_booster_GWh_year": 4.123740658258928,
+      "direct_heat_GWh_year": 238.03901539821854,
+      "heat_shortfall_GWh_year": 37.83727850575808,
+      "selected_sector_comparator_tCO2e_year": 303038.86182299,
+      "project_partial_lifecycle_tCO2e_year": 55037.775958563754,
+      "selected_sector_avoided_tCO2e_year": 248001.08586442625,
+      "selected_sector_reduction_pct": 81.83804690016548,
+      "status": "SIMULATED SCENARIO; NOT A VERIFIED TERRITORIAL INVENTORY"
+    }
+  ],
+  "Asparagopsis_75pct_vs_absent_net_increment_tCO2e_year": 4432.746109,
+  "livestock_base_status": "2100 cattle and 75% methane efficacy assumed, not farm-audited or EU-feed-authorized",
+  "rack_IT_note": "437 racks x 135kW = 58.995 MW thermal-design; 64.8462 MW is total planning IT, NOT 437 racks at rated TDP; other IT allocations must be specified",
+  "electricity_transmission_note": "Grid import/export 200 MW and renewable 660 MW PV / 555 MW wind are unapproved scenario resources",
+  "biogas_note": "Unused CH4 assumed flared at 99% destruction; flare installations and legal disposal unverified",
+  "carbon_not_counted": [
+    "grid export displacement credits",
+    "food substitution credits",
+    "future verified territorial emissions inventory"
+  ],
+  "stronger_evidence_needed": [
+    "official municipal population and parcels",
+    "equipment specs and metered cooling",
+    "distribution grid N-1 power flows and connection permits",
+    "local feed safety authorization and live-animal efficacy",
+    "water-rights and aquaculture permits",
+    "source-specific market and lifecycle factors"
+  ]
+}

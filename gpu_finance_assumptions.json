@@ -1,0 +1,41 @@
+{
+  "datasheet_url": "https://www.nvidia.com/en-us/data-center/gb300-nvl72/",
+  "system_model": "LIQUID-COOLED GB300 NVL72, 72 B300 GPUs per rack, 132 kW nominal",
+  "gpus_per_server": 72,
+  "server_nameplate_it_kw": 132,
+  "site_it_non_server_reserve_fraction": 0.1,
+  "availability_fraction": 0.995,
+  "mean_year_hours_from_2010_2025_weather": 8766,
+  "billable_gpu_utilizations": [
+    0.5,
+    0.65,
+    0.75,
+    0.85,
+    0.95
+  ],
+  "default_billable_gpu_utilization": 0.75,
+  "collection_royalty_fraction": 0.1,
+  "capital_contingency_fraction_for_surcharge": 0.15,
+  "shared_energy_capex_allocation_fraction": 0.25,
+  "shared_energy_annual_opex_allocation_fraction": 0.25,
+  "cost_exclusions": "Provisional vendor rack CAPEX and liquid-cooling installation costs included in V7 20-year TCO sensitivity but not V6 community funding budget; other omitted inputs remain unpriced",
+  "community_capex_categories": [
+    "farm_greenhouse",
+    "farm_RAS",
+    "seaweed_saline_scrubber",
+    "vehicles",
+    "public_chargers",
+    "digester",
+    "waste_collection",
+    "digestate_drying"
+  ],
+  "shared_energy_capex_categories": [
+    "wind",
+    "solar",
+    "battery",
+    "grid_interconnect",
+    "backup_generator",
+    "engine_ORC_unverified",
+    "integrated_dryer_PVT_cooling"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model_period": "2010-2025",
+  "reference_efficiency": 0.75,
+  "with_75pct_seaweed_avoided_tCO2e_annual_mean": 249584.09853234125,
+  "without_seaweed_avoided_tCO2e_annual_mean": 245151.35242342565,
+  "difference_in_net_avoided_tCO2e_annual_mean": 4432.746108915599,
+  "without_seaweed_grid_import_MWh_annual_mean": 108497.70181267252,
+  "note": "Both actual reruns, using the same weather 2010-2025; modeled efficacy is NOT a measured livestock outcome."
+}

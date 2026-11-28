@@ -1,0 +1,412 @@
+﻿station_code,station_name,monitoring_type,sample_date,water_temperature_c,parameter_code,units,source_sample_date,sample_timestamp_utc,analysis_id,sample_depth,source_json,source_row
+0010-FQ,Jiloca / Daroca,surface,2010-04-05,11.8,TEM_AG,degC,05/04/2010,2010-04-05T11:20:00.000Z,77063,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,1
+0010-FQ,Jiloca / Daroca,surface,2010-05-13,13.0,TEM_AG,degC,13/05/2010,2010-05-13T13:40:00.000Z,77865,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,2
+0010-FQ,Jiloca / Daroca,surface,2010-06-01,19.4,TEM_AG,degC,01/06/2010,2010-06-01T16:50:00.000Z,78061,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,3
+0010-FQ,Jiloca / Daroca,surface,2010-06-16,15.0,TEM_AG,degC,16/06/2010,2010-06-16T12:00:00.000Z,78314,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,4
+0010-FQ,Jiloca / Daroca,surface,2010-07-06,20.2,TEM_AG,degC,06/07/2010,2010-07-06T15:50:00.000Z,78563,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,5
+0010-FQ,Jiloca / Daroca,surface,2010-08-24,19.7,TEM_AG,degC,24/08/2010,2010-08-24T12:22:00.000Z,79037,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,6
+0010-FQ,Jiloca / Daroca,surface,2010-09-09,15.9,TEM_AG,degC,09/09/2010,2010-09-09T15:00:00.000Z,79191,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,7
+0010-FQ,Jiloca / Daroca,surface,2011-02-07,7.7,TEM_AG,degC,07/02/2011,2011-02-07T09:40:00.000Z,80504,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,8
+0010-FQ,Jiloca / Daroca,surface,2011-02-22,11.2,TEM_AG,degC,22/02/2011,2011-02-22T14:25:00.000Z,80703,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,9
+0010-FQ,Jiloca / Daroca,surface,2011-04-18,14.5,TEM_AG,degC,18/04/2011,2011-04-18T14:45:00.000Z,81353,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,10
+0010-FQ,Jiloca / Daroca,surface,2011-05-18,18.0,TEM_AG,degC,18/05/2011,2011-05-18T17:50:00.000Z,81682,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,11
+0010-FQ,Jiloca / Daroca,surface,2011-06-14,16.9,TEM_AG,degC,14/06/2011,2011-06-14T11:45:00.000Z,81969,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,12
+0010-FQ,Jiloca / Daroca,surface,2011-07-11,19.7,TEM_AG,degC,11/07/2011,2011-07-11T15:00:00.000Z,82280,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,13
+0010-FQ,Jiloca / Daroca,surface,2011-07-18,18.7,TEM_AG,degC,18/07/2011,2011-07-18T16:20:00.000Z,82349,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,14
+0010-FQ,Jiloca / Daroca,surface,2011-09-19,13.3,TEM_AG,degC,19/09/2011,2011-09-19T12:05:00.000Z,83063,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,15
+0010-FQ,Jiloca / Daroca,surface,2011-11-23,12.5,TEM_AG,degC,23/11/2011,2011-11-23T13:15:00.000Z,84345,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,16
+0010-FQ,Jiloca / Daroca,surface,2012-01-31,8.5,TEM_AG,degC,31/01/2012,2012-01-31T13:10:00.000Z,84968,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,17
+0010-FQ,Jiloca / Daroca,surface,2012-02-06,7.5,TEM_AG,degC,06/02/2012,2012-02-06T15:50:00.000Z,85149,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,18
+0010-FQ,Jiloca / Daroca,surface,2012-04-09,12.0,TEM_AG,degC,09/04/2012,2012-04-09T12:30:00.000Z,85971,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,19
+0010-FQ,Jiloca / Daroca,surface,2012-05-03,13.8,TEM_AG,degC,03/05/2012,2012-05-03T13:00:00.000Z,86253,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,20
+0010-FQ,Jiloca / Daroca,surface,2012-06-26,18.9,TEM_AG,degC,26/06/2012,2012-06-26T12:00:00.000Z,87108,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,21
+0010-FQ,Jiloca / Daroca,surface,2012-07-09,18.7,TEM_AG,degC,09/07/2012,2012-07-09T12:50:00.000Z,87253,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,22
+0010-FQ,Jiloca / Daroca,surface,2012-07-09,20.9,TEM_AG,degC,09/07/2012,2012-07-09T14:50:00.000Z,87250,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,23
+0010-FQ,Jiloca / Daroca,surface,2012-09-18,15.8,TEM_AG,degC,18/09/2012,2012-09-18T10:05:00.000Z,88157,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,24
+0010-FQ,Jiloca / Daroca,surface,2012-11-05,14.4,TEM_AG,degC,05/11/2012,2012-11-05T16:30:00.000Z,89458,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,25
+0010-FQ,Jiloca / Daroca,surface,2013-01-22,7.5,TEM_AG,degC,22/01/2013,2013-01-22T12:55:00.000Z,91410,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,26
+0010-FQ,Jiloca / Daroca,surface,2013-02-21,10.8,TEM_AG,degC,21/02/2013,2013-02-21T11:30:00.000Z,91739,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,27
+0010-FQ,Jiloca / Daroca,surface,2013-05-14,14.3,TEM_AG,degC,14/05/2013,2013-05-14T12:50:00.000Z,93724,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,28
+0010-FQ,Jiloca / Daroca,surface,2013-06-27,18.4,TEM_AG,degC,27/06/2013,2013-06-27T16:50:00.000Z,95114,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,29
+0010-FQ,Jiloca / Daroca,surface,2013-07-16,18.2,TEM_AG,degC,16/07/2013,2013-07-16T12:30:00.000Z,95240,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,30
+0010-FQ,Jiloca / Daroca,surface,2013-09-05,16.5,TEM_AG,degC,05/09/2013,2013-09-05T11:00:00.000Z,95927,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,31
+0010-FQ,Jiloca / Daroca,surface,2013-10-22,14.4,TEM_AG,degC,22/10/2013,2013-10-22T10:20:00.000Z,96570,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,32
+0010-FQ,Jiloca / Daroca,surface,2014-02-25,10.0,TEM_AG,degC,25/02/2014,2014-02-25T12:40:00.000Z,98654,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,33
+0010-FQ,Jiloca / Daroca,surface,2014-05-20,14.4,TEM_AG,degC,20/05/2014,2014-05-20T12:30:00.000Z,99764,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,34
+0010-FQ,Jiloca / Daroca,surface,2014-06-02,15.0,TEM_AG,degC,02/06/2014,2014-06-02T12:30:00.000Z,100050,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,35
+0010-FQ,Jiloca / Daroca,surface,2014-07-29,17.3,TEM_AG,degC,29/07/2014,2014-07-29T12:40:00.000Z,101023,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,36
+0010-FQ,Jiloca / Daroca,surface,2014-09-10,18.9,TEM_AG,degC,10/09/2014,2014-09-10T12:05:00.000Z,101530,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,37
+0010-FQ,Jiloca / Daroca,surface,2014-11-11,11.7,TEM_AG,degC,11/11/2014,2014-11-11T15:25:00.000Z,102345,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,38
+0010-FQ,Jiloca / Daroca,surface,2015-02-10,7.9,TEM_AG,degC,10/02/2015,2015-02-10T14:00:00.000Z,103638,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,39
+0010-FQ,Jiloca / Daroca,surface,2015-05-21,12.0,TEM_AG,degC,21/05/2015,2015-05-21T10:25:00.000Z,105036,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,40
+0010-FQ,Jiloca / Daroca,surface,2015-06-10,17.6,TEM_AG,degC,10/06/2015,2015-06-10T12:05:00.000Z,105364,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,41
+0010-FQ,Jiloca / Daroca,surface,2015-07-06,21.0,TEM_AG,degC,06/07/2015,2015-07-06T11:30:00.000Z,105931,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,42
+0010-FQ,Jiloca / Daroca,surface,2015-09-16,18.0,TEM_AG,degC,16/09/2015,2015-09-16T11:20:00.000Z,106770,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,43
+0010-FQ,Jiloca / Daroca,surface,2015-10-29,14.4,TEM_AG,degC,29/10/2015,2015-10-29T11:40:00.000Z,107439,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,44
+0010-FQ,Jiloca / Daroca,surface,2016-02-24,9.7,TEM_AG,degC,24/02/2016,2016-02-24T12:20:00.000Z,108954,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,45
+0010-FQ,Jiloca / Daroca,surface,2016-05-19,14.4,TEM_AG,degC,19/05/2016,2016-05-19T11:30:00.000Z,109956,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,46
+0010-FQ,Jiloca / Daroca,surface,2016-06-27,17.1,TEM_AG,degC,27/06/2016,2016-06-27T11:56:00.000Z,110601,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,47
+0010-FQ,Jiloca / Daroca,surface,2016-07-18,19.0,TEM_AG,degC,18/07/2016,2016-07-18T12:00:00.000Z,111016,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,48
+0010-FQ,Jiloca / Daroca,surface,2016-09-14,16.4,TEM_AG,degC,14/09/2016,2016-09-14T11:42:00.000Z,111678,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,49
+0010-FQ,Jiloca / Daroca,surface,2016-10-27,15.8,TEM_AG,degC,27/10/2016,2016-10-27T13:20:00.000Z,112324,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,50
+0010-FQ,Jiloca / Daroca,surface,2017-02-06,8.4,TEM_AG,degC,06/02/2017,2017-02-06T13:20:00.000Z,113782,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,51
+0010-FQ,Jiloca / Daroca,surface,2017-05-10,16.0,TEM_AG,degC,10/05/2017,2017-05-10T13:15:00.000Z,115072,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,52
+0010-FQ,Jiloca / Daroca,surface,2017-06-13,20.3,TEM_AG,degC,13/06/2017,2017-06-13T15:05:00.000Z,115628,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,53
+0010-FQ,Jiloca / Daroca,surface,2017-07-25,17.1,TEM_AG,degC,25/07/2017,2017-07-25T12:20:00.000Z,116244,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,54
+0010-FQ,Jiloca / Daroca,surface,2017-09-18,13.2,TEM_AG,degC,18/09/2017,2017-09-18T11:50:00.000Z,116800,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,55
+0010-FQ,Jiloca / Daroca,surface,2017-10-03,15.6,TEM_AG,degC,03/10/2017,2017-10-03T13:00:00.000Z,116985,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,56
+0010-FQ,Jiloca / Daroca,surface,2018-02-19,10.2,TEM_AG,degC,19/02/2018,2018-02-19T13:15:00.000Z,118626,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,57
+0010-FQ,Jiloca / Daroca,surface,2018-05-23,18.1,TEM_AG,degC,23/05/2018,2018-05-23T13:06:00.000Z,119777,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,58
+0010-FQ,Jiloca / Daroca,surface,2018-06-11,14.5,TEM_AG,degC,11/06/2018,2018-06-11T11:00:00.000Z,120263,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,59
+0010-FQ,Jiloca / Daroca,surface,2018-07-25,18.1,TEM_AG,degC,25/07/2018,2018-07-25T11:05:00.000Z,120867,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,60
+0010-FQ,Jiloca / Daroca,surface,2018-09-12,17.2,TEM_AG,degC,12/09/2018,2018-09-12T10:55:00.000Z,121208,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,61
+0010-FQ,Jiloca / Daroca,surface,2018-11-12,12.5,TEM_AG,degC,12/11/2018,2018-11-12T11:15:00.000Z,121913,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,62
+0010-FQ,Jiloca / Daroca,surface,2019-02-25,10.0,TEM_AG,degC,25/02/2019,2019-02-25T12:15:00.000Z,122918,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,63
+0010-FQ,Jiloca / Daroca,surface,2019-05-09,14.0,TEM_AG,degC,09/05/2019,2019-05-09T11:22:00.000Z,123793,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,64
+0010-FQ,Jiloca / Daroca,surface,2019-06-24,19.6,TEM_AG,degC,24/06/2019,2019-06-24T15:10:00.000Z,124420,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,65
+0010-FQ,Jiloca / Daroca,surface,2019-07-03,18.8,TEM_AG,degC,03/07/2019,2019-07-03T13:30:00.000Z,124555,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,66
+0010-FQ,Jiloca / Daroca,surface,2019-09-19,16.7,TEM_AG,degC,19/09/2019,2019-09-19T12:15:00.000Z,125666,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,67
+0010-FQ,Jiloca / Daroca,surface,2019-11-13,11.7,TEM_AG,degC,13/11/2019,2019-11-13T11:00:00.000Z,126297,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,68
+0010-FQ,Jiloca / Daroca,surface,2020-02-18,12.2,TEM_AG,degC,18/02/2020,2020-02-18T13:42:00.000Z,127528,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,69
+0010-FQ,Jiloca / Daroca,surface,2020-03-09,10.8,TEM_AG,degC,09/03/2020,2020-03-09T11:45:00.000Z,131248,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,70
+0010-FQ,Jiloca / Daroca,surface,2020-05-12,14.3,TEM_AG,degC,12/05/2020,2020-05-12T14:45:00.000Z,127979,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,71
+0010-FQ,Jiloca / Daroca,surface,2020-06-23,18.7,TEM_AG,degC,23/06/2020,2020-06-23T14:50:00.000Z,134193,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,72
+0010-FQ,Jiloca / Daroca,surface,2020-07-06,17.3,TEM_AG,degC,06/07/2020,2020-07-06T09:09:00.000Z,128565,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,73
+0010-FQ,Jiloca / Daroca,surface,2020-09-03,14.6,TEM_AG,degC,03/09/2020,2020-09-03T10:10:00.000Z,136030,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,74
+0010-FQ,Jiloca / Daroca,surface,2020-11-09,11.8,TEM_AG,degC,09/11/2020,2020-11-09T10:50:00.000Z,130295,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,75
+0010-FQ,Jiloca / Daroca,surface,2020-12-03,8.70,TEM_AG,degC,03/12/2020,2020-12-03T11:20:00.000Z,136594,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,76
+0010-FQ,Jiloca / Daroca,surface,2021-02-22,11.5,TEM_AG,degC,22/02/2021,2021-02-22T12:20:00.000Z,132070,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,77
+0010-FQ,Jiloca / Daroca,surface,2021-03-19,9.00,TEM_AG,degC,19/03/2021,2021-03-19T08:25:00.000Z,139605,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,78
+0010-FQ,Jiloca / Daroca,surface,2021-05-04,14.2,TEM_AG,degC,04/05/2021,2021-05-04T12:10:00.000Z,132889,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,79
+0010-FQ,Jiloca / Daroca,surface,2021-06-22,15.6,TEM_AG,degC,22/06/2021,2021-06-22T12:15:00.000Z,140042,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,80
+0010-FQ,Jiloca / Daroca,surface,2021-08-19,16.8,TEM_AG,degC,19/08/2021,2021-08-19T11:10:00.000Z,134838,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,81
+0010-FQ,Jiloca / Daroca,surface,2021-09-20,14.7,TEM_AG,degC,20/09/2021,2021-09-20T11:25:00.000Z,140572,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,82
+0010-FQ,Jiloca / Daroca,surface,2021-10-21,15.3,TEM_AG,degC,21/10/2021,2021-10-21T12:40:00.000Z,135560,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,83
+0010-FQ,Jiloca / Daroca,surface,2021-12-23,10.0,TEM_AG,degC,23/12/2021,2021-12-23T10:50:00.000Z,140959,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,84
+0010-FQ,Jiloca / Daroca,surface,2022-01-27,8.8,TEM_AG,degC,27/01/2022,2022-01-27T14:50:00.000Z,137824,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,85
+0010-FQ,Jiloca / Daroca,surface,2022-03-17,11.0,TEM_AG,degC,17/03/2022,2022-03-17T10:10:00.000Z,145191,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,86
+0010-FQ,Jiloca / Daroca,surface,2022-04-25,11.7,TEM_AG,degC,25/04/2022,2022-04-25T10:45:00.000Z,138592,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,87
+0010-FQ,Jiloca / Daroca,surface,2022-06-20,17.4,TEM_AG,degC,20/06/2022,2022-06-20T12:25:00.000Z,145532,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,88
+0010-FQ,Jiloca / Daroca,surface,2022-09-01,19.5,TEM_AG,degC,01/09/2022,2022-09-01T11:15:00.000Z,142220,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,89
+0010-FQ,Jiloca / Daroca,surface,2022-09-19,16.7,TEM_AG,degC,19/09/2022,2022-09-19T11:50:00.000Z,145976,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,90
+0010-FQ,Jiloca / Daroca,surface,2022-11-22,12.9,TEM_AG,degC,22/11/2022,2022-11-22T13:20:00.000Z,143088,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,91
+0010-FQ,Jiloca / Daroca,surface,2022-12-30,12.1,TEM_AG,degC,30/12/2022,2022-12-30T11:30:00.000Z,146987,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,92
+0010-FQ,Jiloca / Daroca,surface,2023-01-13,10.2,TEM_AG,degC,13/01/2023,2023-01-13T13:40:00.000Z,150910,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,93
+0010-FQ,Jiloca / Daroca,surface,2023-02-08,8.50,TEM_AG,degC,08/02/2023,2023-02-08T12:30:00.000Z,146383,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,94
+0010-FQ,Jiloca / Daroca,surface,2023-03-03,8.30,TEM_AG,degC,03/03/2023,2023-03-03T11:30:00.000Z,151998,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,95
+0010-FQ,Jiloca / Daroca,surface,2023-04-05,11.5,TEM_AG,degC,05/04/2023,2023-04-05T14:15:00.000Z,151257,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,96
+0010-FQ,Jiloca / Daroca,surface,2023-05-02,15.2,TEM_AG,degC,02/05/2023,2023-05-02T14:05:00.000Z,147658,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,97
+0010-FQ,Jiloca / Daroca,surface,2023-06-01,15.2,TEM_AG,degC,01/06/2023,2023-06-01T08:20:00.000Z,152148,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,98
+0010-FQ,Jiloca / Daroca,surface,2023-07-06,17.9,TEM_AG,degC,06/07/2023,2023-07-06T10:50:00.000Z,151553,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,99
+0010-FQ,Jiloca / Daroca,surface,2023-08-02,17.6,TEM_AG,degC,02/08/2023,2023-08-02T07:20:00.000Z,149173,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,100
+0010-FQ,Jiloca / Daroca,surface,2023-09-21,15.8,TEM_AG,degC,21/09/2023,2023-09-21T12:00:00.000Z,152934,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,101
+0010-FQ,Jiloca / Daroca,surface,2023-10-05,16.0,TEM_AG,degC,05/10/2023,2023-10-05T09:55:00.000Z,153049,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,102
+0010-FQ,Jiloca / Daroca,surface,2023-11-06,12.1,TEM_AG,degC,06/11/2023,2023-11-06T12:20:00.000Z,150154,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,103
+0010-FQ,Jiloca / Daroca,surface,2023-12-21,9.80,TEM_AG,degC,21/12/2023,2023-12-21T11:40:00.000Z,153735,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,104
+0010-FQ,Jiloca / Daroca,surface,2024-01-11,9.8,TEM_AG,degC,11/01/2024,2024-01-11T12:55:00.000Z,154583,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,105
+0010-FQ,Jiloca / Daroca,surface,2024-02-08,11.8,TEM_AG,degC,08/02/2024,2024-02-08T13:35:00.000Z,153215,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,106
+0010-FQ,Jiloca / Daroca,surface,2024-03-06,8.9,TEM_AG,degC,06/03/2024,2024-03-06T08:35:00.000Z,155299,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,107
+0010-FQ,Jiloca / Daroca,surface,2024-04-18,10.6,TEM_AG,degC,18/04/2024,2024-04-18T09:49:00.000Z,156448,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,108
+0010-FQ,Jiloca / Daroca,surface,2024-05-06,14.4,TEM_AG,degC,06/05/2024,2024-05-06T12:30:00.000Z,154565,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,109
+0010-FQ,Jiloca / Daroca,surface,2024-06-03,14.3,TEM_AG,degC,03/06/2024,2024-06-03T09:15:00.000Z,157499,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,110
+0010-FQ,Jiloca / Daroca,surface,2024-07-12,18.5,TEM_AG,degC,12/07/2024,2024-07-12T08:20:00.000Z,158013,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,111
+0010-FQ,Jiloca / Daroca,surface,2024-08-06,20.7,TEM_AG,degC,06/08/2024,2024-08-06T14:35:00.000Z,158259,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,112
+0010-FQ,Jiloca / Daroca,surface,2024-09-02,17.9,TEM_AG,degC,02/09/2024,2024-09-02T08:35:00.000Z,156735,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,113
+0010-FQ,Jiloca / Daroca,surface,2024-11-19,13.1,TEM_AG,degC,19/11/2024,2024-11-19T12:10:00.000Z,157897,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,114
+0010-FQ,Jiloca / Daroca,surface,2025-01-27,11.8,TEM_AG,degC,27/01/2025,2025-01-27T09:35:00.000Z,159018,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,115
+0010-FQ,Jiloca / Daroca,surface,2025-02-10,10.2,TEM_AG,degC,10/02/2025,2025-02-10T10:30:00.000Z,162753,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,116
+0010-FQ,Jiloca / Daroca,surface,2025-03-10,11.2,TEM_AG,degC,10/03/2025,2025-03-10T12:00:00.000Z,164342,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,117
+0010-FQ,Jiloca / Daroca,surface,2025-04-08,14.3,TEM_AG,degC,08/04/2025,2025-04-08T12:10:00.000Z,160299,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,118
+0010-FQ,Jiloca / Daroca,surface,2025-05-06,12.3,TEM_AG,degC,06/05/2025,2025-05-06T09:30:00.000Z,160530,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,119
+0010-FQ,Jiloca / Daroca,surface,2025-06-09,19.0,TEM_AG,degC,09/06/2025,2025-06-09T12:45:00.000Z,166788,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,120
+0010-FQ,Jiloca / Daroca,surface,2025-07-28,16.1,TEM_AG,degC,28/07/2025,2025-07-28T09:00:00.000Z,167382,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,121
+0010-FQ,Jiloca / Daroca,surface,2025-08-20,17.9,TEM_AG,degC,20/08/2025,2025-08-20T11:10:00.000Z,162618,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,122
+0010-FQ,Jiloca / Daroca,surface,2025-09-24,14.3,TEM_AG,degC,24/09/2025,2025-09-24T12:20:00.000Z,163218,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,123
+0010-FQ,Jiloca / Daroca,surface,2025-10-20,15.8,TEM_AG,degC,20/10/2025,2025-10-20T09:40:00.000Z,168784,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,124
+0010-FQ,Jiloca / Daroca,surface,2025-11-17,12.3,TEM_AG,degC,17/11/2025,2025-11-17T10:10:00.000Z,163963,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,125
+0010-FQ,Jiloca / Daroca,surface,2025-12-15,10.8,TEM_AG,degC,15/12/2025,2025-12-15T11:45:00.000Z,168921,,api_results/surface_Daroca_superficiales_data_getByElements_94bd43daf32f.json,126
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2010-03-16,12.3,TEM_AG,degC,16/03/2010,2010-03-16T16:00:00.000Z,76905,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,1
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2010-05-13,14.9,TEM_AG,degC,13/05/2010,2010-05-13T15:30:00.000Z,77864,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,2
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2010-08-12,17.8,TEM_AG,degC,12/08/2010,2010-08-12T11:50:00.000Z,78954,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,3
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2010-12-28,8.8,TEM_AG,degC,28/12/2010,2010-12-28T12:25:00.000Z,80111,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,4
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2011-03-22,11.9,TEM_AG,degC,22/03/2011,2011-03-22T10:50:00.000Z,80993,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,5
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2011-05-18,16.0,TEM_AG,degC,18/05/2011,2011-05-18T16:35:00.000Z,81683,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,6
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2011-07-18,18.6,TEM_AG,degC,18/07/2011,2011-07-18T14:10:00.000Z,82350,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,7
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2011-10-05,16.1,TEM_AG,degC,05/10/2011,2011-10-05T12:40:00.000Z,83290,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,8
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2012-01-10,11.4,TEM_AG,degC,10/01/2012,2012-01-10T15:10:00.000Z,84726,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,9
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2012-04-16,11.1,TEM_AG,degC,16/04/2012,2012-04-16T12:50:00.000Z,86057,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,10
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2012-07-05,17.3,TEM_AG,degC,05/07/2012,2012-07-05T12:45:00.000Z,87224,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,11
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2012-10-08,16.3,TEM_AG,degC,08/10/2012,2012-10-08T13:45:00.000Z,88747,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,12
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2013-01-15,10.2,TEM_AG,degC,15/01/2013,2013-01-15T11:30:00.000Z,91339,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,13
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2013-05-14,14.7,TEM_AG,degC,14/05/2013,2013-05-14T11:45:00.000Z,93728,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,14
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2013-10-22,15.6,TEM_AG,degC,22/10/2013,2013-10-22T11:15:00.000Z,96573,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,15
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2014-01-27,12.5,TEM_AG,degC,27/01/2014,2014-01-27T12:30:00.000Z,98038,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,16
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2014-04-02,14.2,TEM_AG,degC,02/04/2014,2014-04-02T11:45:00.000Z,99113,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,17
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2014-07-16,18.3,TEM_AG,degC,16/07/2014,2014-07-16T13:00:00.000Z,100739,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,18
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2014-11-11,13.4,TEM_AG,degC,11/11/2014,2014-11-11T16:40:00.000Z,102344,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,19
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2015-03-02,14.3,TEM_AG,degC,02/03/2015,2015-03-02T11:35:00.000Z,103879,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,20
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2015-06-10,17.6,TEM_AG,degC,10/06/2015,2015-06-10T12:45:00.000Z,105367,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,21
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2015-08-26,18.5,TEM_AG,degC,26/08/2015,2015-08-26T12:25:00.000Z,106519,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,22
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2015-11-18,14.4,TEM_AG,degC,18/11/2015,2015-11-18T14:20:00.000Z,107629,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,23
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2016-02-24,12.7,TEM_AG,degC,24/02/2016,2016-02-24T13:05:00.000Z,108950,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,24
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2016-06-27,17.0,TEM_AG,degC,27/06/2016,2016-06-27T13:00:00.000Z,110604,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,25
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2016-08-31,17.4,TEM_AG,degC,31/08/2016,2016-08-31T11:15:00.000Z,111491,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,26
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2016-10-27,16.3,TEM_AG,degC,27/10/2016,2016-10-27T12:45:00.000Z,112329,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,27
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2017-02-06,11.4,TEM_AG,degC,06/02/2017,2017-02-06T14:05:00.000Z,113777,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,28
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2017-06-13,19.1,TEM_AG,degC,13/06/2017,2017-06-13T15:40:00.000Z,115631,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,29
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2017-08-01,18.2,TEM_AG,degC,01/08/2017,2017-08-01T12:45:00.000Z,116320,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,30
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2017-10-03,16.5,TEM_AG,degC,03/10/2017,2017-10-03T13:45:00.000Z,116989,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,31
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2018-02-19,12.6,TEM_AG,degC,19/02/2018,2018-02-19T12:10:00.000Z,118621,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,32
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2018-06-11,15.4,TEM_AG,degC,11/06/2018,2018-06-11T10:30:00.000Z,120266,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,33
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2018-09-12,17.0,TEM_AG,degC,12/09/2018,2018-09-12T11:50:00.000Z,121204,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,34
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2018-11-12,14.5,TEM_AG,degC,12/11/2018,2018-11-12T12:00:00.000Z,121909,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,35
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2019-02-25,12.9,TEM_AG,degC,25/02/2019,2019-02-25T13:00:00.000Z,122913,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,36
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2019-06-24,17.7,TEM_AG,degC,24/06/2019,2019-06-24T14:30:00.000Z,124423,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,37
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2019-09-19,16.9,TEM_AG,degC,19/09/2019,2019-09-19T13:05:00.000Z,125663,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,38
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2019-11-13,13.4,TEM_AG,degC,13/11/2019,2019-11-13T10:15:00.000Z,126294,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,39
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-02-17,12.4,TEM_AG,degC,17/02/2020,2020-02-17T11:21:00.000Z,131159,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,40
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-03-09,13.8,TEM_AG,degC,09/03/2020,2020-03-09T13:17:00.000Z,131313,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,41
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-05-27,18.0,TEM_AG,degC,27/05/2020,2020-05-27T12:50:00.000Z,133850,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,42
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-07-09,17.2,TEM_AG,degC,09/07/2020,2020-07-09T10:40:00.000Z,135843,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,43
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-08-12,17.2,TEM_AG,degC,12/08/2020,2020-08-12T12:30:00.000Z,135906,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,44
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-09-03,16.2,TEM_AG,degC,03/09/2020,2020-09-03T11:05:00.000Z,136211,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,45
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-10-06,14.5,TEM_AG,degC,06/10/2020,2020-10-06T11:50:00.000Z,136283,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,46
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-11-13,13.5,TEM_AG,degC,13/11/2020,2020-11-13T13:05:00.000Z,136472,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,47
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2020-12-03,9.30,TEM_AG,degC,03/12/2020,2020-12-03T09:50:00.000Z,136731,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,48
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-01-21,10.2,TEM_AG,degC,21/01/2021,2021-01-21T09:25:00.000Z,138848,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,49
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-02-11,10.8,TEM_AG,degC,11/02/2021,2021-02-11T09:55:00.000Z,138847,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,50
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-03-26,14.1,TEM_AG,degC,26/03/2021,2021-03-26T11:35:00.000Z,139617,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,51
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-04-19,12.4,TEM_AG,degC,19/04/2021,2021-04-19T09:40:00.000Z,139616,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,52
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-05-13,14.5,TEM_AG,degC,13/05/2021,2021-05-13T12:40:00.000Z,140088,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,53
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-06-22,16.3,TEM_AG,degC,22/06/2021,2021-06-22T14:30:00.000Z,140086,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,54
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-07-14,16.0,TEM_AG,degC,14/07/2021,2021-07-14T12:25:00.000Z,140315,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,55
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-08-19,17.0,TEM_AG,degC,19/08/2021,2021-08-19T23:35:00.000Z,140314,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,56
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-09-20,15.7,TEM_AG,degC,20/09/2021,2021-09-20T12:40:00.000Z,140599,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,57
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-10-21,15.9,TEM_AG,degC,21/10/2021,2021-10-21T12:30:00.000Z,140648,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,58
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-11-15,13.2,TEM_AG,degC,15/11/2021,2021-11-15T12:05:00.000Z,140908,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,59
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2021-12-23,12.4,TEM_AG,degC,23/12/2021,2021-12-23T12:55:00.000Z,141123,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,60
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-01-24,10.9,TEM_AG,degC,24/01/2022,2022-01-24T11:55:00.000Z,144670,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,61
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-02-10,12.3,TEM_AG,degC,10/02/2022,2022-02-10T12:45:00.000Z,144752,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,62
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-03-17,12.0,TEM_AG,degC,17/03/2022,2022-03-17T09:05:00.000Z,145184,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,63
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-04-21,11.4,TEM_AG,degC,21/04/2022,2022-04-21T10:40:00.000Z,145265,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,64
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-05-12,16.8,TEM_AG,degC,12/05/2022,2022-05-12T12:30:00.000Z,145338,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,65
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-06-20,17.9,TEM_AG,degC,20/06/2022,2022-06-20T14:00:00.000Z,145519,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,66
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-07-14,18.1,TEM_AG,degC,14/07/2022,2022-07-14T13:30:00.000Z,145764,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,67
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-08-18,16.8,TEM_AG,degC,18/08/2022,2022-08-18T14:15:00.000Z,145842,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,68
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-09-19,17.4,TEM_AG,degC,19/09/2022,2022-09-19T13:00:00.000Z,145974,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,69
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-10-21,15.8,TEM_AG,degC,21/10/2022,2022-10-21T12:35:00.000Z,146240,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,70
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-11-15,15.0,TEM_AG,degC,15/11/2022,2022-11-15T13:10:00.000Z,146709,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,71
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2022-12-30,13.9,TEM_AG,degC,30/12/2022,2022-12-30T13:40:00.000Z,146982,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,72
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-01-11,12.6,TEM_AG,degC,11/01/2023,2023-01-11T13:35:00.000Z,150921,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,73
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-02-08,11.8,TEM_AG,degC,08/02/2023,2023-02-08T14:15:00.000Z,150936,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,74
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-03-03,10.6,TEM_AG,degC,03/03/2023,2023-03-03T12:40:00.000Z,151990,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,75
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-04-21,14.9,TEM_AG,degC,21/04/2023,2023-04-21T10:45:00.000Z,151270,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,76
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-05-03,15.4,TEM_AG,degC,03/05/2023,2023-05-03T12:40:00.000Z,151343,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,77
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-06-13,16.8,TEM_AG,degC,13/06/2023,2023-06-13T13:45:00.000Z,152172,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,78
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-07-14,18.9,TEM_AG,degC,14/07/2023,2023-07-14T12:24:00.000Z,151540,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,79
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-08-29,16.4,TEM_AG,degC,29/08/2023,2023-08-29T11:20:00.000Z,151725,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,80
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-09-21,15.9,TEM_AG,degC,21/09/2023,2023-09-21T11:15:00.000Z,152937,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,81
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-10-20,14.3,TEM_AG,degC,20/10/2023,2023-10-20T10:46:00.000Z,153107,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,82
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-11-06,13.9,TEM_AG,degC,06/11/2023,2023-11-06T13:20:00.000Z,153502,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,83
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2023-12-21,12.6,TEM_AG,degC,21/12/2023,2023-12-21T12:40:00.000Z,153743,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,84
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-01-19,11.9,TEM_AG,degC,19/01/2024,2024-01-19T10:00:00.000Z,154587,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,85
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-02-08,13.1,TEM_AG,degC,08/02/2024,2024-02-08T15:05:00.000Z,155035,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,86
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-03-04,13.3,TEM_AG,degC,04/03/2024,2024-03-04T13:20:00.000Z,155308,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,87
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-04-18,12.9,TEM_AG,degC,18/04/2024,2024-04-18T08:46:00.000Z,156447,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,88
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-05-08,14.7,TEM_AG,degC,08/05/2024,2024-05-08T11:45:00.000Z,156918,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,89
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-06-13,16.1,TEM_AG,degC,13/06/2024,2024-06-13T12:05:00.000Z,157506,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,90
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-07-12,17.6,TEM_AG,degC,12/07/2024,2024-07-12T09:05:00.000Z,158024,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,91
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-08-06,19.6,TEM_AG,degC,06/08/2024,2024-08-06T15:20:00.000Z,158254,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,92
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2024-09-12,17.3,TEM_AG,degC,12/09/2024,2024-09-12T13:00:00.000Z,158870,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,93
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-01-21,12.3,TEM_AG,degC,21/01/2025,2025-01-21T09:00:00.000Z,158939,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,94
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-02-10,12.7,TEM_AG,degC,10/02/2025,2025-02-10T11:25:00.000Z,162763,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,95
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-03-10,14.3,TEM_AG,degC,10/03/2025,2025-03-10T14:30:00.000Z,164346,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,96
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-04-14,15.5,TEM_AG,degC,14/04/2025,2025-04-14T13:30:00.000Z,164448,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,97
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-05-06,13.0,TEM_AG,degC,06/05/2025,2025-05-06T08:45:00.000Z,160528,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,98
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-06-09,19.4,TEM_AG,degC,09/06/2025,2025-06-09T13:25:00.000Z,166794,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,99
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-07-28,18.3,TEM_AG,degC,28/07/2025,2025-07-28T10:05:00.000Z,167385,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,100
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-08-20,19.3,TEM_AG,degC,20/08/2025,2025-08-20T12:45:00.000Z,167469,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,101
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-09-24,15.5,TEM_AG,degC,24/09/2025,2025-09-24T10:40:00.000Z,163223,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,102
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-10-22,16.5,TEM_AG,degC,22/10/2025,2025-10-22T11:20:00.000Z,168789,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,103
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-11-17,13.8,TEM_AG,degC,17/11/2025,2025-11-17T11:00:00.000Z,163964,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,104
+0042-FQ,Jiloca / Calamocha - El Poyo del Cid,surface,2025-12-15,13.0,TEM_AG,degC,15/12/2025,2025-12-15T10:55:00.000Z,168939,,api_results/surface_Calamocha_superficiales_data_getByElements_65b7430e2ea4.json,105
+0244-FQ,Jiloca / Luco de Jiloca,surface,2013-01-15,9.6,TEM_AG,degC,15/01/2013,2013-01-15T12:35:00.000Z,91340,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,1
+0244-FQ,Jiloca / Luco de Jiloca,surface,2013-05-14,15.0,TEM_AG,degC,14/05/2013,2013-05-14T12:15:00.000Z,93730,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,2
+0244-FQ,Jiloca / Luco de Jiloca,surface,2013-11-12,13.20,TEM_AG,degC,12/11/2013,2013-11-12T00:00:00.000Z,98465,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,3
+0244-FQ,Jiloca / Luco de Jiloca,surface,2014-02-25,10.6,TEM_AG,degC,25/02/2014,2014-02-25T13:10:00.000Z,98656,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,4
+0244-FQ,Jiloca / Luco de Jiloca,surface,2014-05-20,15.2,TEM_AG,degC,20/05/2014,2014-05-20T13:00:00.000Z,99767,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,5
+0244-FQ,Jiloca / Luco de Jiloca,surface,2014-07-29,17.7,TEM_AG,degC,29/07/2014,2014-07-29T13:20:00.000Z,101027,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,6
+0244-FQ,Jiloca / Luco de Jiloca,surface,2014-11-11,12.4,TEM_AG,degC,11/11/2014,2014-11-11T15:50:00.000Z,102346,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,7
+0244-FQ,Jiloca / Luco de Jiloca,surface,2015-02-10,9.6,TEM_AG,degC,10/02/2015,2015-02-10T14:35:00.000Z,103641,,api_results/surface_Luco_superficiales_data_getByElements_b3a00554241a.json,8
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2010-05-26,16.7,TEM_AG,degC,26/05/2010,2010-05-26T00:00:00.000Z,100134,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,1
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2011-09-20,14.3,TEM_AG,degC,20/09/2011,2011-09-20T00:00:00.000Z,110113,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,2
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2012-09-05,17.6,TEM_AG,degC,05/09/2012,2012-09-05T00:00:00.000Z,120090,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,3
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2014-08-26,17.2,TEM_AG,degC,26/08/2014,2014-08-26T00:00:00.000Z,140100,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,4
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2015-07-16,19.6,TEM_AG,degC,16/07/2015,2015-07-16T00:00:00.000Z,150119,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,5
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2017-07-17,17.9,TEM_AG,degC,17/07/2017,2017-07-17T00:00:00.000Z,170064,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,6
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2018-05-20,16.7,TEM_AG,degC,20/05/2018,2018-05-20T00:00:00.000Z,180143,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,7
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2019-05-07,16.8,TEM_AG,degC,07/05/2019,2019-05-07T00:00:00.000Z,190287,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,8
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2020-09-07,15.7,TEM_AG,degC,07/09/2020,2020-09-07T13:00:00.000Z,20R4201,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,9
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2021-08-05,19.0,TEM_AG,degC,05/08/2021,2021-08-05T16:17:00.000Z,21R4780,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,10
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2022-10-24,15.4,TEM_AG,degC,24/10/2022,2022-10-24T12:18:00.000Z,22R3520,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,11
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2023-10-18,16.5,TEM_AG,degC,18/10/2023,2023-10-18T10:00:00.000Z,23R4176,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,12
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2024-06-10,15.7,TEM_AG,degC,10/06/2024,2024-06-10T00:00:00.000Z,24R4200,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,13
+1203-BIO,Jiloca / Morata de Jiloca (BIO),surface,2025-06-17,19.4,TEM_AG,degC,17/06/2025,2025-06-17T00:00:00.000Z,25R2604,,api_results/surface_Morata_BIO_superficiales_data_getByElements_993c710cd883.json,14
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2010-05-13,12.4,TEM_AG,degC,13/05/2010,2010-05-13T12:50:00.000Z,77868,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,1
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2010-09-09,16.1,TEM_AG,degC,09/09/2010,2010-09-09T14:30:00.000Z,79195,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,2
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2011-03-21,12.4,TEM_AG,degC,21/03/2011,2011-03-21T14:20:00.000Z,80958,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,3
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2011-05-11,16.5,TEM_AG,degC,11/05/2011,2011-05-11T12:00:00.000Z,81620,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,4
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2011-07-18,20.0,TEM_AG,degC,18/07/2011,2011-07-18T16:55:00.000Z,82354,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,5
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2011-10-05,15.9,TEM_AG,degC,05/10/2011,2011-10-05T15:30:00.000Z,83293,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,6
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2012-01-10,7.7,TEM_AG,degC,10/01/2012,2012-01-10T16:35:00.000Z,84731,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,7
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2012-04-18,11.0,TEM_AG,degC,18/04/2012,2012-04-18T13:00:00.000Z,86108,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,8
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2012-09-27,13.2,TEM_AG,degC,27/09/2012,2012-09-27T12:50:00.000Z,88650,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,9
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2012-11-22,11.9,TEM_AG,degC,22/11/2012,2012-11-22T15:15:00.000Z,89877,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,10
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2013-01-17,9.5,TEM_AG,degC,17/01/2013,2013-01-17T13:10:00.000Z,91381,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,11
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2013-06-27,16.2,TEM_AG,degC,27/06/2013,2013-06-27T12:10:00.000Z,95108,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,12
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2013-10-28,14.0,TEM_AG,degC,28/10/2013,2013-10-28T12:00:00.000Z,96625,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,13
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2014-01-27,10.3,TEM_AG,degC,27/01/2014,2014-01-27T14:20:00.000Z,98048,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,14
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2014-04-02,13.6,TEM_AG,degC,02/04/2014,2014-04-02T10:40:00.000Z,99122,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,15
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2014-07-16,21.3,TEM_AG,degC,16/07/2014,2014-07-16T14:00:00.000Z,100749,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,16
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2014-10-06,13.8,TEM_AG,degC,06/10/2014,2014-10-06T10:30:00.000Z,101853,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,17
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2015-01-12,8.7,TEM_AG,degC,12/01/2015,2015-01-12T13:40:00.000Z,103292,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,18
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2015-06-10,18.4,TEM_AG,degC,10/06/2015,2015-06-10T16:12:00.000Z,105365,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,19
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2015-08-26,16.0,TEM_AG,degC,26/08/2015,2015-08-26T09:40:00.000Z,106518,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,20
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2015-10-15,10.1,TEM_AG,degC,15/10/2015,2015-10-15T10:50:00.000Z,107232,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,21
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2016-02-03,10.2,TEM_AG,degC,03/02/2016,2016-02-03T10:30:00.000Z,108723,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,22
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2016-06-27,16.3,TEM_AG,degC,27/06/2016,2016-06-27T10:20:00.000Z,110602,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,23
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2016-08-31,17.4,TEM_AG,degC,31/08/2016,2016-08-31T12:15:00.000Z,111490,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,24
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2016-10-27,15.0,TEM_AG,degC,27/10/2016,2016-10-27T13:40:00.000Z,112327,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,25
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2017-02-01,9.7,TEM_AG,degC,01/02/2017,2017-02-01T14:15:00.000Z,113672,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,26
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2017-06-13,20.3,TEM_AG,degC,13/06/2017,2017-06-13T13:25:00.000Z,115629,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,27
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2017-08-01,18.1,TEM_AG,degC,01/08/2017,2017-08-01T11:30:00.000Z,116319,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,28
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2017-10-03,15.5,TEM_AG,degC,03/10/2017,2017-10-03T12:15:00.000Z,116988,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,29
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2018-02-05,8.2,TEM_AG,degC,05/02/2018,2018-02-05T13:10:00.000Z,118471,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,30
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2018-06-11,15.7,TEM_AG,degC,11/06/2018,2018-06-11T13:45:00.000Z,120264,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,31
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2018-09-12,16.3,TEM_AG,degC,12/09/2018,2018-09-12T10:15:00.000Z,121207,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,32
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2018-11-12,12.8,TEM_AG,degC,12/11/2018,2018-11-12T10:30:00.000Z,121912,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,33
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2019-02-11,11.5,TEM_AG,degC,11/02/2019,2019-02-11T13:20:00.000Z,122766,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,34
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2019-05-09,18.9,TEM_AG,degC,09/05/2019,2019-05-09T12:00:00.000Z,123794,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,35
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2019-06-24,19.3,TEM_AG,degC,24/06/2019,2019-06-24T16:00:00.000Z,124421,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,36
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2019-07-03,20.5,TEM_AG,degC,03/07/2019,2019-07-03T15:00:00.000Z,124554,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,37
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2019-11-13,11.5,TEM_AG,degC,13/11/2019,2019-11-13T11:30:00.000Z,126296,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,38
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-02-17,11.5,TEM_AG,degC,17/02/2020,2020-02-17T16:42:00.000Z,131252,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,39
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-03-03,9.5,TEM_AG,degC,03/03/2020,2020-03-03T11:06:00.000Z,131086,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,40
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-05-26,18.5,TEM_AG,degC,26/05/2020,2020-05-26T15:50:00.000Z,128129,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,41
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-06-15,16.4,TEM_AG,degC,15/06/2020,2020-06-15T16:50:00.000Z,134099,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,42
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-06-18,18.2,TEM_AG,degC,18/06/2020,2020-06-18T12:34:00.000Z,128378,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,43
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-07-28,18.8,TEM_AG,degC,28/07/2020,2020-07-28T09:50:00.000Z,128832,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,44
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-08-17,19.0,TEM_AG,degC,17/08/2020,2020-08-17T12:20:00.000Z,135771,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,45
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-09-21,16.1,TEM_AG,degC,21/09/2020,2020-09-21T11:30:00.000Z,129705,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,46
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-10-01,13.0,TEM_AG,degC,01/10/2020,2020-10-01T08:20:00.000Z,136056,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,47
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-11-09,12.7,TEM_AG,degC,09/11/2020,2020-11-09T16:10:00.000Z,136399,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,48
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2020-12-02,9.50,TEM_AG,degC,02/12/2020,2020-12-02T13:00:00.000Z,136769,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,49
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-01-20,6.10,TEM_AG,degC,20/01/2021,2021-01-20T10:05:00.000Z,138854,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,50
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-02-17,11.5,TEM_AG,degC,17/02/2021,2021-02-17T11:55:00.000Z,132017,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,51
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-03-19,9.00,TEM_AG,degC,19/03/2021,2021-03-19T09:15:00.000Z,139384,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,52
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-04-14,13.4,TEM_AG,degC,14/04/2021,2021-04-14T13:10:00.000Z,139383,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,53
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-05-03,13.0,TEM_AG,degC,03/05/2021,2021-05-03T14:00:00.000Z,132870,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,54
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-06-03,18.3,TEM_AG,degC,03/06/2021,2021-06-03T10:45:00.000Z,133312,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,55
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-07-01,18.9,TEM_AG,degC,01/07/2021,2021-07-01T10:50:00.000Z,134261,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,56
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-08-18,16.5,TEM_AG,degC,18/08/2021,2021-08-18T12:20:00.000Z,140329,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,57
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-09-27,25.3,TEM_AG,degC,27/09/2021,2021-09-27T12:50:00.000Z,135226,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,58
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-10-20,15.2,TEM_AG,degC,20/10/2021,2021-10-20T13:00:00.000Z,140677,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,59
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-11-11,10.5,TEM_AG,degC,11/11/2021,2021-11-11T12:35:00.000Z,140910,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,60
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2021-12-21,10.0,TEM_AG,degC,21/12/2021,2021-12-21T13:25:00.000Z,141097,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,61
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-01-19,5.50,TEM_AG,degC,19/01/2022,2022-01-19T08:35:00.000Z,144665,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,62
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-02-21,10.1,TEM_AG,degC,21/02/2022,2022-02-21T12:55:00.000Z,138036,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,63
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-03-15,11.9,TEM_AG,degC,15/03/2022,2022-03-15T12:00:00.000Z,145117,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,64
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-04-19,13.0,TEM_AG,degC,19/04/2022,2022-04-19T11:40:00.000Z,145204,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,65
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-05-11,16.5,TEM_AG,degC,11/05/2022,2022-05-11T10:30:00.000Z,138951,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,66
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-06-14,18.1,TEM_AG,degC,14/06/2022,2022-06-14T10:45:00.000Z,141245,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,67
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-07-25,18.5,TEM_AG,degC,25/07/2022,2022-07-25T11:40:00.000Z,141952,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,68
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-08-29,18.1,TEM_AG,degC,29/08/2022,2022-08-29T09:30:00.000Z,145814,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,69
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-09-01,19.3,TEM_AG,degC,01/09/2022,2022-09-01T10:20:00.000Z,142218,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,70
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-10-17,15.5,TEM_AG,degC,17/10/2022,2022-10-17T08:40:00.000Z,146339,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,71
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-11-10,13.0,TEM_AG,degC,10/11/2022,2022-11-10T15:25:00.000Z,146653,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,72
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2022-12-16,11.5,TEM_AG,degC,16/12/2022,2022-12-16T13:00:00.000Z,147095,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,73
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-01-13,9.20,TEM_AG,degC,13/01/2023,2023-01-13T12:50:00.000Z,150789,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,74
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-02-02,8.40,TEM_AG,degC,02/02/2023,2023-02-02T15:30:00.000Z,144404,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,75
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-03-02,7.40,TEM_AG,degC,02/03/2023,2023-03-02T14:15:00.000Z,151887,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,76
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-04-05,10.3,TEM_AG,degC,05/04/2023,2023-04-05T12:30:00.000Z,151256,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,77
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-05-02,14.7,TEM_AG,degC,02/05/2023,2023-05-02T12:40:00.000Z,147660,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,78
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-06-12,18.2,TEM_AG,degC,12/06/2023,2023-06-12T14:20:00.000Z,148104,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,79
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-07-05,19.7,TEM_AG,degC,05/07/2023,2023-07-05T15:35:00.000Z,148460,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,80
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-08-02,17.9,TEM_AG,degC,02/08/2023,2023-08-02T08:15:00.000Z,151675,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,81
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-09-11,19.0,TEM_AG,degC,11/09/2023,2023-09-11T12:20:00.000Z,149452,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,82
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-10-04,16.6,TEM_AG,degC,04/10/2023,2023-10-04T12:45:00.000Z,153031,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,83
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-11-09,12.6,TEM_AG,degC,09/11/2023,2023-11-09T13:00:00.000Z,153466,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,84
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2023-12-20,8.30,TEM_AG,degC,20/12/2023,2023-12-20T12:20:00.000Z,153755,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,85
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-01-09,8.0,TEM_AG,degC,09/01/2024,2024-01-09T12:45:00.000Z,154628,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,86
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-02-07,8.9,TEM_AG,degC,07/02/2024,2024-02-07T10:30:00.000Z,152801,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,87
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-03-06,8.9,TEM_AG,degC,06/03/2024,2024-03-06T09:40:00.000Z,155423,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,88
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-04-18,11.8,TEM_AG,degC,18/04/2024,2024-04-18T10:32:00.000Z,156591,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,89
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-05-06,13.9,TEM_AG,degC,06/05/2024,2024-05-06T11:25:00.000Z,154567,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,90
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-06-03,14.5,TEM_AG,degC,03/06/2024,2024-06-03T10:05:00.000Z,155217,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,91
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-07-01,19.0,TEM_AG,degC,01/07/2024,2024-07-01T13:30:00.000Z,155778,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,92
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-08-06,21.0,TEM_AG,degC,06/08/2024,2024-08-06T13:50:00.000Z,158327,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,93
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2024-09-02,18.9,TEM_AG,degC,02/09/2024,2024-09-02T09:30:00.000Z,156731,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,94
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-01-27,11.4,TEM_AG,degC,27/01/2025,2025-01-27T09:00:00.000Z,162675,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,95
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-02-10,8.7,TEM_AG,degC,10/02/2025,2025-02-10T09:25:00.000Z,159146,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,96
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-03-10,11.8,TEM_AG,degC,10/03/2025,2025-03-10T16:20:00.000Z,159448,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,97
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-04-08,16.8,TEM_AG,degC,08/04/2025,2025-04-08T14:10:00.000Z,160311,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,98
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-05-06,13.9,TEM_AG,degC,06/05/2025,2025-05-06T10:15:00.000Z,160529,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,99
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-06-09,20.6,TEM_AG,degC,09/06/2025,2025-06-09T14:15:00.000Z,161211,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,100
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-07-22,18.1,TEM_AG,degC,22/07/2025,2025-07-22T09:55:00.000Z,161776,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,101
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-08-20,20.4,TEM_AG,degC,20/08/2025,2025-08-20T12:00:00.000Z,167450,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,102
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-09-24,15.2,TEM_AG,degC,24/09/2025,2025-09-24T13:00:00.000Z,163222,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,103
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-10-23,16.5,TEM_AG,degC,23/10/2025,2025-10-23T13:50:00.000Z,163665,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,104
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-11-17,13.0,TEM_AG,degC,17/11/2025,2025-11-17T11:55:00.000Z,168857,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,105
+1203-FQ,Jiloca / Morata de Jiloca (FQ),surface,2025-12-15,10.2,TEM_AG,degC,15/12/2025,2025-12-15T12:25:00.000Z,168985,,api_results/surface_Morata_FQ_superficiales_data_getByElements_905a402a35a0.json,106
+261960013,Ojos de Caminreal,groundwater,2012-10-15,14.3,TEM_AG,degC,15/10/2012,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,7
+261960013,Ojos de Caminreal,groundwater,2014-04-23,14.9,TEM_AG,degC,23/04/2014,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,6
+261960013,Ojos de Caminreal,groundwater,2016-02-18,10.3,TEM_AG,degC,18/02/2016,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,5
+261960013,Ojos de Caminreal,groundwater,2020-10-07,16.8,TEM_AG,degC,07/10/2020,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,4
+261960013,Ojos de Caminreal,groundwater,2022-03-14,14.4,TEM_AG,degC,14/03/2022,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,3
+261960013,Ojos de Caminreal,groundwater,2025-05-28,16.1,TEM_AG,degC,28/05/2025,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,2
+261960013,Ojos de Caminreal,groundwater,2025-11-12,12.9,TEM_AG,degC,12/11/2025,,,,api_results/groundwater_Ojos_Caminreal_wcas_data_getByElements_ecd280569637.json,1
+262030001,Ojos de Monreal,groundwater,2010-07-12,16.3,TEM_AG,degC,12/07/2010,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,29
+262030001,Ojos de Monreal,groundwater,2011-09-07,17.0,TEM_AG,degC,07/09/2011,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,28
+262030001,Ojos de Monreal,groundwater,2012-05-16,17.2,TEM_AG,degC,16/05/2012,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,27
+262030001,Ojos de Monreal,groundwater,2012-10-29,15.5,TEM_AG,degC,29/10/2012,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,26
+262030001,Ojos de Monreal,groundwater,2013-06-23,16.6,TEM_AG,degC,23/06/2013,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,25
+262030001,Ojos de Monreal,groundwater,2013-10-27,16.3,TEM_AG,degC,27/10/2013,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,24
+262030001,Ojos de Monreal,groundwater,2014-06-02,14.9,TEM_AG,degC,02/06/2014,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,23
+262030001,Ojos de Monreal,groundwater,2014-11-25,14.4,TEM_AG,degC,25/11/2014,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,22
+262030001,Ojos de Monreal,groundwater,2015-06-22,13.0,TEM_AG,degC,22/06/2015,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,21
+262030001,Ojos de Monreal,groundwater,2015-11-18,10.0,TEM_AG,degC,18/11/2015,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,20
+262030001,Ojos de Monreal,groundwater,2016-06-22,16.6,TEM_AG,degC,22/06/2016,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,19
+262030001,Ojos de Monreal,groundwater,2016-12-12,14.9,TEM_AG,degC,12/12/2016,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,18
+262030001,Ojos de Monreal,groundwater,2017-06-20,17.0,TEM_AG,degC,20/06/2017,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,17
+262030001,Ojos de Monreal,groundwater,2017-10-23,16.4,TEM_AG,degC,23/10/2017,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,16
+262030001,Ojos de Monreal,groundwater,2018-06-01,18.0,TEM_AG,degC,01/06/2018,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,15
+262030001,Ojos de Monreal,groundwater,2019-06-03,15.9,TEM_AG,degC,03/06/2019,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,14
+262030001,Ojos de Monreal,groundwater,2019-11-28,16.6,TEM_AG,degC,28/11/2019,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,13
+262030001,Ojos de Monreal,groundwater,2020-06-29,18.0,TEM_AG,degC,29/06/2020,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,12
+262030001,Ojos de Monreal,groundwater,2020-11-09,17.0,TEM_AG,degC,09/11/2020,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,11
+262030001,Ojos de Monreal,groundwater,2021-06-29,17.5,TEM_AG,degC,29/06/2021,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,10
+262030001,Ojos de Monreal,groundwater,2021-11-29,15.8,TEM_AG,degC,29/11/2021,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,9
+262030001,Ojos de Monreal,groundwater,2022-06-07,17.8,TEM_AG,degC,07/06/2022,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,8
+262030001,Ojos de Monreal,groundwater,2022-11-14,16.9,TEM_AG,degC,14/11/2022,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,7
+262030001,Ojos de Monreal,groundwater,2023-05-09,15.1,TEM_AG,degC,09/05/2023,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,6
+262030001,Ojos de Monreal,groundwater,2023-11-20,15.7,TEM_AG,degC,20/11/2023,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,5
+262030001,Ojos de Monreal,groundwater,2024-05-02,15.6,TEM_AG,degC,02/05/2024,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,4
+262030001,Ojos de Monreal,groundwater,2025-03-19,15.1,TEM_AG,degC,19/03/2025,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,3
+262030001,Ojos de Monreal,groundwater,2025-06-12,20.2,TEM_AG,degC,12/06/2025,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,2
+262030001,Ojos de Monreal,groundwater,2025-11-12,12.5,TEM_AG,degC,12/11/2025,,,,api_results/groundwater_Ojos_Monreal_wcas_data_getByElements_85ae14d7ce2d.json,1
+262230001,Fuente de Cella,groundwater,2012-11-19,14.0,TEM_AG,degC,19/11/2012,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,7
+262230001,Fuente de Cella,groundwater,2014-04-23,12.0,TEM_AG,degC,23/04/2014,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,6
+262230001,Fuente de Cella,groundwater,2016-03-21,13.8,TEM_AG,degC,21/03/2016,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,5
+262230001,Fuente de Cella,groundwater,2021-07-12,13.4,TEM_AG,degC,12/07/2021,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,4
+262230001,Fuente de Cella,groundwater,2023-07-11,14.5,TEM_AG,degC,11/07/2023,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,3
+262230001,Fuente de Cella,groundwater,2025-05-29,13.9,TEM_AG,degC,29/05/2025,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,2
+262230001,Fuente de Cella,groundwater,2025-11-11,14.6,TEM_AG,degC,11/11/2025,,,,api_results/groundwater_Fuente_Cella_wcas_data_getByElements_0bce3ea3f2fc.json,1
+262230044,Cella - water supply borehole,groundwater,2011-11-23,14.0,TEM_AG,degC,23/11/2011,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,9
+262230044,Cella - water supply borehole,groundwater,2012-10-16,12.9,TEM_AG,degC,16/10/2012,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,8
+262230044,Cella - water supply borehole,groundwater,2013-02-12,11.6,TEM_AG,degC,12/02/2013,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,7
+262230044,Cella - water supply borehole,groundwater,2016-04-05,14.6,TEM_AG,degC,05/04/2016,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,6
+262230044,Cella - water supply borehole,groundwater,2017-02-15,12.6,TEM_AG,degC,15/02/2017,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,5
+262230044,Cella - water supply borehole,groundwater,2022-11-21,15.6,TEM_AG,degC,21/11/2022,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,4
+262230044,Cella - water supply borehole,groundwater,2025-03-20,13.1,TEM_AG,degC,20/03/2025,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,3
+262230044,Cella - water supply borehole,groundwater,2025-04-08,12.2,TEM_AG,degC,08/04/2025,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,2
+262230044,Cella - water supply borehole,groundwater,2025-12-18,13.4,TEM_AG,degC,18/12/2025,,,,api_results/groundwater_Cella_Abastecimiento_Well_wcas_data_getByElements_f01eb3f6b180.json,1

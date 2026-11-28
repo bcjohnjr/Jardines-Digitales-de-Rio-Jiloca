@@ -1,0 +1,38 @@
+{
+  "financial": {
+    "real_discount_rate": 0.07, "evaluation_years": 20, "utilization_fraction": 0.75,
+    "vehicle_price_eur": 50000, "vehicle_economic_use_years": 12,
+    "liquid_GB300_rack_eur_assumed": 4200000, "land_gpu_upgrade_relative_to_first_purchase": 0.75,
+    "grid_PUE": 1.18, "spain_grid_eur_per_kWh": 0.114,
+    "gas_plant_fuel_eur_per_kWh_e_net": 0.085,
+    "traditional_facility_annual_eur_per_IT_MW": 100000
+  },
+  "household": {
+    "retail_charging_eur_per_kWh": 0.24,
+    "retail_vegetables_eur_per_kg": 2.2, "retail_seafood_eur_per_kg": 12.0,
+    "reference_heat_eur_per_kWh": 0.09
+  },
+  "marketing": {
+    "premium_sensitivity_fraction": [0,0.05,0.10,0.20,0.295],
+    "products": {
+      "community_free_vegetables_not_for_sale": {"assumed_commercial_kg_per_year":0,"base_eur_kg":2.2,"sale_fraction":0,"incremental_margin_capture_fraction":0.6},
+      "commercial_expansion_vegetables": {"assumed_commercial_kg_per_year":0,"base_eur_kg":1.8,"sale_fraction":0.75,"incremental_margin_capture_fraction":0.6},
+      "commercial_expansion_seafood": {"assumed_commercial_kg_per_year":600000,"base_eur_kg":11,"sale_fraction":0.7,"incremental_margin_capture_fraction":0.5},
+      "local_ham_partner_farmer": {"assumed_commercial_kg_per_year":100000,"base_eur_kg":12,"sale_fraction":0.7,"incremental_margin_capture_fraction":0.5},
+      "local_dried_beef_jerky_partner_farmer": {"assumed_commercial_kg_per_year":80000,"base_eur_kg":24,"sale_fraction":0.7,"incremental_margin_capture_fraction":0.5},
+      "other_local_dried_agricultural_products": {"assumed_commercial_kg_per_year":300000,"base_eur_kg":3.0,"sale_fraction":0.5,"incremental_margin_capture_fraction":0.5}
+    },
+    "note":"Premium assumptions are consumer-stated willingness-to-pay screens, not observed market demand. 29.5% was the average premium in a multi-country meta-analysis, not a guaranteed local premium. Extra seafood, ham, jerky and sale quantities require new production and contracts."
+  },
+  "satellites": {
+    "source_FCC_status":"Grant-in-part conditional RF authority granted November 25 2026; not production proof",
+    "reported_nominal_compute_power_kW_per_module":175,
+    "orbit_altitude_km":550,
+    "solar_flux_W_m2":1361,
+    "scenarios": {
+      "optimistic_unverified": {"fraction_power_usable_for_B300_equivalent_compute":0.90,"satellite_assembly_eur":8000000,"satellite_mass_kg":5000,"launch_eur_per_kg":500,"replacement_unit_factor_after_first":0.75,"annual_orbital_maintenance_ground_eur_per_unit":100000,"annual_optical_ground_gateway_eur":25000000,"solar_system_electric_efficiency":0.85,"solar_panel_efficiency":0.32,"sunlit_duty_fraction":0.75,"heat_fraction_of_electrical_power":0.90,"radiator_effectiveness_fraction":0.70,"radiator_emissivity":0.9,"radiator_K":325,"earth_service_RTT_ms":15},
+      "central_unverified": {"fraction_power_usable_for_B300_equivalent_compute":0.80,"satellite_assembly_eur":20000000,"satellite_mass_kg":10000,"launch_eur_per_kg":1500,"replacement_unit_factor_after_first":1.0,"annual_orbital_maintenance_ground_eur_per_unit":250000,"annual_optical_ground_gateway_eur":80000000,"solar_system_electric_efficiency":0.80,"solar_panel_efficiency":0.30,"sunlit_duty_fraction":0.65,"heat_fraction_of_electrical_power":0.94,"radiator_effectiveness_fraction":0.50,"radiator_emissivity":0.9,"radiator_K":320,"earth_service_RTT_ms":40},
+      "adverse_unverified": {"fraction_power_usable_for_B300_equivalent_compute":0.65,"satellite_assembly_eur":45000000,"satellite_mass_kg":20000,"launch_eur_per_kg":3000,"replacement_unit_factor_after_first":1.10,"annual_orbital_maintenance_ground_eur_per_unit":750000,"annual_optical_ground_gateway_eur":150000000,"solar_system_electric_efficiency":0.75,"solar_panel_efficiency":0.27,"sunlit_duty_fraction":0.55,"heat_fraction_of_electrical_power":0.96,"radiator_effectiveness_fraction":0.35,"radiator_emissivity":0.85,"radiator_K":315,"earth_service_RTT_ms":100}
+    }
+  }
+}

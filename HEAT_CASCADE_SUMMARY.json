@@ -1,0 +1,25 @@
+{
+  "programme": "Jiloca direct warm-liquid heat cascade after pre-existing household, dryer, greenhouse, RAS and digester obligations",
+  "additional_gh_m2": 88649.67875578467,
+  "additional_RAS_m2": 31660.599555637385,
+  "additional_gh_gross_t_yr": 2127.5922901388317,
+  "additional_RAS_gross_t_yr": 253.28479644509906,
+  "additional_freshwater_input_m3_yr": 153363.94424750746,
+  "initial_recoverable_waste_heat_MWh_per_yr": 266362.974495525,
+  "incremental_useful_heat_MWh_per_yr": 31002.473603970306,
+  "incremental_demand_heat_MWh_per_yr": 31158.264928612727,
+  "incremental_heat_unserved_MWh_per_yr": 155.7913246424214,
+  "incremental_heat_satisfied_fraction": 0.9950000000000206,
+  "incremental_gh_and_RAS_electricity_MWh_yr": 10574.640251582889,
+  "incremental_grid_import_MWh_yr": 4514.53364590422,
+  "incremental_grid_export_reduction_MWh_yr": 3974.7752621040636,
+  "added_capex_eur": 51543456.07657766,
+  "annualized_capex_eur": 4865337.621987156,
+  "caveats": [
+    "Additional farm heating is DIRECT at assumed temperature grades; no data-centre heat pump",
+    "This assumes same hourly source availability as previous heat-ledger, and no new system heat bottlenecks",
+    "Extra farm electric load redispatched, but reduced cooling fan power not credited",
+    "No water rights, farm-market proof, salmonids/seafood species-temperature feasibility or vendor heat network design",
+    "Existing downstream thermal grade 55C-to-52C, then 40/30/22C is conceptual, not multi-stage exergetic equipment design"
+  ]
+}

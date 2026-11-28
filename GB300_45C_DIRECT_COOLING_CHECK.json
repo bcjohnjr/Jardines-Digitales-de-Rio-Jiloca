@@ -1,0 +1,11 @@
+{
+  "rack_nominal_total_power_kW_lenovo": 135,
+  "liquid_fraction_approx": 0.9,
+  "liquid_heat_kW": 121.5,
+  "rack_flow_L_min_45C_supply_lenovo": 177,
+  "thermally_inferred_return_C": 54.839092374096055,
+  "is_60C_return_OEM_approved": false,
+  "central_heat_pump_kWh": 0,
+  "nominal_GPU_rack_inlet_C": 45,
+  "note": "45C is rack coolant inlet; actual facility loop must allow CDU HX approach. Return computed, not a manufacturer upper limit. ~10% heat is air-side."
+}

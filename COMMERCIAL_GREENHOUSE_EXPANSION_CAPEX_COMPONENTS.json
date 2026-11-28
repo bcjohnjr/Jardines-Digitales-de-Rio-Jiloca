@@ -1,0 +1,22 @@
+{
+  "CAPEX": {
+    "wind": 860250000,
+    "solar": 481800000,
+    "battery": 179800000,
+    "farm_greenhouse": 144000000.0,
+    "farm_RAS": 45296977.941176474,
+    "seaweed_saline_scrubber": 1575000.0,
+    "vehicles": 293700000,
+    "public_chargers": 4500000,
+    "digester": 18500000,
+    "waste_collection": 4700000,
+    "grid_interconnect": 35000000,
+    "backup_generator": 82500000,
+    "engine_ORC_unverified": 37500000,
+    "integrated_dryer_PVT_cooling": 91220808.0,
+    "digestate_drying": 1440000
+  },
+  "fuel_total_available_e_MWh": 5375.104085325,
+  "conventional_cooler_CAPEX_comparator_eur": 14094321.57,
+  "veg_surplus_t_yr": 10181.838
+}

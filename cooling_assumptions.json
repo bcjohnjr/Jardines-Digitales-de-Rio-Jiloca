@@ -1,0 +1,99 @@
+{
+  "heat_scenario": "community_first",
+  "cooling_heat_factor_on_it": 1.05,
+  "useful_heat_grade_match_fraction": 0.85,
+  "pv_mwp_all_sites": 220.0,
+  "pv_nominal_w_per_m2": 220.0,
+  "pvt_fluid_to_panel_u_w_m2k": 15.0,
+  "pvt_emissivity": 0.9,
+  "pvt_hydraulic_cap_fraction_of_site_heat": 1.0,
+  "dryer_air_temperature_rise_design_C": 15.0,
+  "dryer_heat_exchanger_min_pinch_C": 5.0,
+  "thermal_store_charge_rate_mw_per_mwh": 0.25,
+  "thermal_store_discharge_rate_mw_per_mwh": 0.25,
+  "thermal_store_initial_fraction": 0.0,
+  "financial_assumptions_NOT_supplier_quotes": {
+    "installed_dry_cooler_eur_per_kw": 180,
+    "dry_cooler_nameplate_oversize_ratio": 1.15,
+    "dryer_empty_mode_retrofit_eur_per_kw": 115,
+    "pvt_cooling_hydraulic_retrofit_eur_per_m2": 12,
+    "incremental_thermal_storage_eur_per_kwh": 18,
+    "controls_eur_per_site": 75000,
+    "electricity_eur_per_kwh": 0.14,
+    "dryer_fan_kw_e_per_mwth_rejected": 23,
+    "pvt_pump_kw_e_per_mwth_rejected": 10,
+    "dry_cooler_fan_kw_e_per_mwth_rejected": 18,
+    "reference_dryer_mode_upgrade_already_in_solar_and_farm_base": false
+  },
+  "cases": [
+    {
+      "id": "reference_dedicated_cooler",
+      "description": "The same productive heat customers, with dedicated engineered firm dry-cooler reference",
+      "firm_reference": true,
+      "dryer_empty_rating_ratio_heat": 0,
+      "pvt_fraction_of_PV_area": 0,
+      "storage_hours": 0,
+      "pvt_loop_C": 45,
+      "dryer_loop_C": 45,
+      "empty_capacity_during_product_drying_fraction": 0
+    },
+    {
+      "id": "integrated_existing_45C",
+      "description": "Illustrative retrofit: existing crop dryer duty+night PVT+4 h store, low-temperature 45C heat rejection",
+      "firm_reference": false,
+      "dryer_empty_rating_ratio_heat": 0.7,
+      "pvt_fraction_of_PV_area": 0.25,
+      "storage_hours": 4,
+      "pvt_loop_C": 45,
+      "dryer_loop_C": 45,
+      "empty_capacity_during_product_drying_fraction": 0.25
+    },
+    {
+      "id": "integrated_high_temp_55C",
+      "description": "Optimistic larger parallel dryer airflow, 40% PVT, 8 h store; 55C loop requires IT supplier approval",
+      "firm_reference": false,
+      "dryer_empty_rating_ratio_heat": 1.5,
+      "pvt_fraction_of_PV_area": 0.4,
+      "storage_hours": 8,
+      "pvt_loop_C": 55,
+      "dryer_loop_C": 55,
+      "empty_capacity_during_product_drying_fraction": 0.75
+    },
+    {
+      "id": "high_temp_plus3C_Nminus1",
+      "description": "Sensitivity on preceding larger design: ambient +3C and one of four dryer air banks unavailable during entire period",
+      "firm_reference": false,
+      "dryer_empty_rating_ratio_heat": 1.5,
+      "pvt_fraction_of_PV_area": 0.4,
+      "storage_hours": 8,
+      "pvt_loop_C": 55,
+      "dryer_loop_C": 55,
+      "empty_capacity_during_product_drying_fraction": 0.75,
+      "air_temperature_adder_C": 3.0,
+      "dryer_bank_availability": 0.75
+    },
+    {
+      "id": "high_temp_stress_quiet_hours",
+      "description": "Expanded 55C with full-history +3C air temperature, 25% dryer bank unavailable, quiet hours 22:00-07:00 UTC",
+      "firm_reference": false,
+      "dryer_empty_rating_ratio_heat": 1.5,
+      "pvt_fraction_of_PV_area": 0.4,
+      "storage_hours": 8,
+      "pvt_loop_C": 55,
+      "dryer_loop_C": 55,
+      "empty_capacity_during_product_drying_fraction": 0.75,
+      "dryer_night_operation_permitted": false,
+      "air_temperature_adder_C": 3.0,
+      "dryer_bank_availability": 0.75
+    }
+  ],
+  "model_status": "re-sized 64.8968 MW at 4.6 kW/resident. Thermal heat load based on simulated V4 useful offtakes; weather/cooling simplified, supplier-unverified.",
+  "warm_water_thermal_circuit": {
+    "GPU_inlet_C": 45,
+    "GPU_return_C_nominal": 55,
+    "approved_GPU_return_max_C": "NOT ESTABLISHED: 60C case requires OEM sign-off",
+    "HX_approach_K": 3,
+    "central_heat_pumps": false,
+    "coolant_chemistry": "OEM only"
+  }
+}

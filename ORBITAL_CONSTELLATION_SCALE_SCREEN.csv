@@ -1,0 +1,6 @@
+orbital_modules,scheduled_annual_end_of_life_reentries_if_4yr_life,annual_replacement_launches_at_10t_per_sat_and_125t_rocket,launch_CO2_t_yr_if_replaced_all_4yr_screen,note
+500,125.00000000,1,2830,Illustrative fixed mass/rocket/period; not forecast; collision rates cannot be scaled linearly with fleet density
+1000,250.00000000,1,2830,Illustrative fixed mass/rocket/period; not forecast; collision rates cannot be scaled linearly with fleet density
+10000,2500.00000000,1,2830,Illustrative fixed mass/rocket/period; not forecast; collision rates cannot be scaled linearly with fleet density
+100000,25000.00000000,2,5660,Illustrative fixed mass/rocket/period; not forecast; collision rates cannot be scaled linearly with fleet density
+1000000,250000.00000000,20,56600,Illustrative fixed mass/rocket/period; not forecast; collision rates cannot be scaled linearly with fleet density

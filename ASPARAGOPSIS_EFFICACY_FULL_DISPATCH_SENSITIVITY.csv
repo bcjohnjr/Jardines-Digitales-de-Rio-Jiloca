@@ -1,0 +1,6 @@
+efficacy,feed_status,enteric_methane_credit_tCO2e_per_year,net_selected_boundary_avoided_tCO2e_per_year,grid_import_MWh_per_year,claim_status
+0.000000,not fed,0.000000,245151.352423,108497.701813,"No seaweed fed, no cultivation, separate full hourly rerun"
+0.250000,fed,1499.400000,246585.298532,108916.022419,Same algae dosing and electricity; efficacy sensitivity only
+0.500000,fed,2998.800000,248084.698532,108916.022419,Same algae dosing and electricity; efficacy sensitivity only
+0.750000,fed,4498.200000,249584.098532,108916.022419,Same algae dosing and electricity; efficacy sensitivity only
+0.900000,fed,5397.840000,250483.738532,108916.022419,Same algae dosing and electricity; efficacy sensitivity only

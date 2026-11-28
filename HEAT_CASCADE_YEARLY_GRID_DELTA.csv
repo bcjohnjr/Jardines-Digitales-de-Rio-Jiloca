@@ -1,0 +1,17 @@
+year,added_farm_electricity_MWh,increase_grid_import_MWh,reduction_grid_export_MWh,change_backup_output_MWh,change_unserved_electricity_MWh,incremental_grid_emissions_tCO2e_grid_factor_screen,rejected_heat_avoided_MWh,comment
+2010,10567.40230480,4381.98976035,3938.75760958,31.36443606,0.00000000,609.09657669,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2011,10567.40230480,4762.13934368,4007.88832094,28.95178714,0.00000000,661.93736877,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2012,10596.35409194,4471.51980325,3757.43035174,14.47589357,0.00000000,621.54125265,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2013,10567.40230480,3935.56685709,4406.88804043,30.15811160,0.00000000,547.04379314,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2014,10567.40230480,4065.46262398,4369.47198540,27.74546267,0.00000000,565.09930473,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2015,10567.40230480,4689.11554792,3861.31259145,31.23780628,0.00000000,651.78706116,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2016,10596.35409194,4857.10358562,3510.28324171,31.36443606,0.00000000,675.13739840,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2017,10567.40230480,4459.62901378,3974.20789294,16.88854250,0.00000000,619.88843292,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2018,10567.40230480,4559.32713770,4177.50404108,28.95178714,0.00000000,633.74647214,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2019,10567.40230480,4111.23730787,4132.69775678,29.64641937,0.00000000,571.46198579,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2020,10596.35409194,4843.44734019,3878.66921468,14.33547740,0.00000000,673.23918029,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2021,10567.40230480,4779.56646280,3785.85547706,28.95178714,0.00000000,664.35973833,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2022,10567.40230480,4472.26921144,4199.92316160,28.95178714,0.00000000,621.64542039,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2023,10567.40230480,4291.79203013,4072.74028686,30.15811160,0.00000000,596.55909219,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2024,10596.35409194,4618.96063364,3733.45657139,14.47589357,0.00000000,642.03552808,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded
+2025,10567.40230480,4933.41167503,3789.31765001,30.15811160,0.00000000,685.74422283,31002.47360397,Baseline and expanded redispatch use same pre-cooling auxiliary load; fan savings are excluded

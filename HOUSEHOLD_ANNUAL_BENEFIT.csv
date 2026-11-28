@@ -1,0 +1,8 @@
+population,free_vehicle_households,component,annual_eur_per_household,annual_value_eur_network,caveat
+14097,5874,vehicle_annual_equivalent_eur,4166.67,24475000.0,Scenario value in kind; not an audited cash saving or tax-free transfer
+14097,5874,vehicle_charging_eur,528.7,3105611.04,Scenario value in kind; not an audited cash saving or tax-free transfer
+14097,5874,free_vegetables_eur,770.85,4527956.4,Scenario value in kind; not an audited cash saving or tax-free transfer
+14097,5874,free_seafood_eur,1324.74,7781544.0,Scenario value in kind; not an audited cash saving or tax-free transfer
+14097,5874,space_heat_eur,764.54,4490917.24,Scenario value in kind; not an audited cash saving or tax-free transfer
+14097,5874,hot_water_eur,144.48,848665.83,Scenario value in kind; not an audited cash saving or tax-free transfer
+14097,5874,TOTAL_NONADDITIVE_TO_RETAIL_BASELINE_IF_HOUSEHOLDS_ALREADY_RECEIVE_SUBSIDIES,7699.98,45229694.51,The €50k vehicle remains owned by nonprofit; tax/insurance/maintenance/lease alternatives unvalidated

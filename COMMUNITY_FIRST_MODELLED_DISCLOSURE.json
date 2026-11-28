@@ -1,0 +1,22 @@
+{
+  "scenario": "COMMUNITY_FIRST",
+  "B300_GPUs_assumed": 31464,
+  "annual_conditional_net_avoided_tCO2e_against_multi_sector_baseline": 249584.09853234125,
+  "annual_conditionally_modelled_project_footprint_tCO2e_partial_lifecycle_and_operating": 53454.763290652496,
+  "annual_conditionally_modelled_location_based_grid_tCO2e": 15139.327116306875,
+  "gross_food_water_makeup_and_irrigation_m3_year_unverified": 387444.5470588235,
+  "unverified_key_points": [
+    "No site meters or water-quality observations",
+    "No contracted renewable attributes or residual mix",
+    "No job-level utilization or hardware power trace",
+    "Greenhouse/RAS and seaweed water not verified",
+    "All numbers prospective and conditional"
+  ],
+  "data_centre_cooling_routine_consumptive_water_m3_yr_DESIGN_TARGET": 0.0,
+  "data_centre_total_WUE_L_per_kWh_NOT_YET_DETERMINED": null,
+  "community_farm_water_separate_boundary": true,
+  "net_annual_local_grid_exporter_THIS_MODEL": true,
+  "grid_import_MWh_per_year": 108916.022,
+  "grid_export_MWh_per_year": 467791.058,
+  "net_local_electricity_scope": "NETWORK AGGREGATE / UNVERIFIED, NOT EACH NODE"
+}

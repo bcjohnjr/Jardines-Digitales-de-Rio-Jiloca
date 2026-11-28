@@ -1,0 +1,30 @@
+{
+  "version": "5.1",
+  "status": "UNVERIFIED ENGINEERING DESIGN TARGET AND PROSPECTIVE GRID MODEL, NOT CERTIFICATION",
+  "data_centre_cooling_boundary": {
+    "design": "sealed liquid IT loop; non-evaporative dryer air heat sink and closed-circuit PVT/night radiation; no routine river withdrawals or discharges for cooling",
+    "evaporative_cooling_enabled": false,
+    "routine_cooling_water_withdrawal_m3_per_year_assumed": 0.0,
+    "routine_cooling_water_consumption_m3_per_year_assumed": 0.0,
+    "routine_cooling_evaporation_m3_per_year_assumed": 0.0,
+    "closed_loop_initial_fill_maintenance_flush_leak_makeup_m3_per_year": null,
+    "other_data_centre_site_water_inputs_m3_per_year": null,
+    "total_EU_W_IN_m3_per_year": null,
+    "data_centre_WUE_L_per_kWh": null,
+    "measured_operating_facility": false,
+    "claim_permitted_at_research_stage": "MODELLED ZERO ROUTINE EVAPORATIVE COOLING-WATER CONSUMPTION; NOT AN AUDITED ZERO WUE OR ZERO TOTAL WATER USE CLAIM"
+  },
+  "other_facilities": {
+    "greenhouses_aquaculture_community_digester_and_algae_are_outside_cooling_boundary": true,
+    "food_and_seaweed_water_require_distinct_meters_and_basin_water_rights": true,
+    "avoid_all_project_zero_water_claim": true
+  },
+  "annual_local_electricity_definition": {
+    "proposed_claim": "NET LOCALLY POWERED ON AN ANNUAL METERED-ENERGY BASIS",
+    "necessary_condition": "metered annual exports >= metered annual imports at identical network boundary, and locally sourced verifiable generation capacity and rights",
+    "time_matching": "annual net does not imply 24/7 on-site generation or zero grid electricity emissions",
+    "site_level_status": "NOT DETERMINABLE from existing network-aggregated model; per-node meters needed",
+    "grid_interconnection_export_cap_MW_unapproved": 70,
+    "renewable_EAC_and_double_claiming": "any exported energy attributes cannot simultaneously be used to cancel consumption emissions"
+  }
+}
