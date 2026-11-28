@@ -1,0 +1,6 @@
+*.csv.gz binary
+*.tiff binary
+*.png binary
+*.jpg binary
+*.docx binary
+*.xlsx binary
