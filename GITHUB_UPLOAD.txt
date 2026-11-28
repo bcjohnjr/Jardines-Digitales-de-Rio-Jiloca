@@ -1,0 +1,31 @@
+JARDINES DIGITALES / V7.1 DIRECT-LIQUID — FLAT GITHUB UPLOAD
+Repository: https://github.com/bcjohnjr/Jardines-Digitales-de-Rio-Jiloca
+
+Extract the ZIP CONTENTS, not the ZIP itself, into the repository ROOT.
+Every file is at ROOT, including weather_hourly_ALL_sites.csv.gz (~43 MB).
+The first run uses Python 3 + numpy and pandas; see requirements.txt.
+
+Windows terminal in ROOT:
+  python -m pip install -r requirements.txt
+  python -u jiloca_circular_model.py
+  python -u b300_surcharge_certification.py
+  python -u xgs_ha_model.py
+  python -u triple_comparison_households.py
+  python -u verify_flat_package.py
+  python -u verify_xgs_ha.py
+  python -u verify_sha256_manifest.py
+
+Or double-click: 01_RUN_COMPLETE_MODEL.bat
+For direct cooling/three-way comparison: 06_RUN_DIRECT_WATER_TRIPLE_COMPARISON.bat
+
+After extracting in a cloned repository:
+  git add .
+  git commit -m "Jiloca V7.1 liquid-cooled GB300, direct heat, Spain mega and SpaceX comparisons"
+  git push origin main
+
+IMPORTANT: Running the model may rewrite existing generated output CSV and JSON files.
+If you run 05_VERIFY_SHIPPED_SHA256.bat, run it BEFORE regenerating outputs;
+verification is on original shipped bytes, not on model quality.
+This ZIP has not itself been pushed to GitHub. NO claims of OEM-specified 60C
+returns, fielded million satellites, independently certified carbon neutrality,
+or final peer-review readiness are made.

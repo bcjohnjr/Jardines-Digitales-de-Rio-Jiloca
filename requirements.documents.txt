@@ -1,0 +1,2 @@
+python-docx>=1.1,<2
+# Optional. Model itself does not need python-docx.

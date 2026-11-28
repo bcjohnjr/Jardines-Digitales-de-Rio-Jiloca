@@ -1,0 +1,12 @@
+site_id,site_name,role,latitude,longitude,population_working_estimate,it_mw,original_it_mw,source_note
+cella,Cella,jiloca_site,40.450000,-1.283333,2702,12.429200,11.80,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+villarquemado,Villarquemado,jiloca_site,40.517680,-1.267680,901,4.144600,3.93,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+santa_eulalia,Santa Eulalia del Campo,jiloca_site,40.566700,-1.316700,1004,4.618400,4.38,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+torremocha_group,Torremocha-Torrelacarcel-Alba shared node,jiloca_site,40.590500,-1.297100,432,1.987200,3.10,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+villafranca,Villafranca del Campo,jiloca_site,40.694167,-1.346111,290,1.334000,1.27,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+monreal,Monreal del Campo,jiloca_site,40.789444,-1.353611,2578,11.858800,11.26,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+torrijo,Torrijo del Campo,jiloca_site,40.825000,-1.337778,501,2.304600,2.20,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+caminreal,Caminreal,jiloca_site,40.838611,-1.320833,606,2.787600,2.70,2025 municipal padron per Ministerio Registro de Entidades Locales and INE-derived data; exact 4.6kW/person
+fuentes_claras,Fuentes Claras,jiloca_site,40.863611,-1.323611,428,1.968800,1.90,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+calamocha,Calamocha,jiloca_site,40.916667,-1.300000,4655,21.413000,20.40,Working 2025 municipal INE-derived count; independently confirm municipal catchment and publication cutoff
+mora_proxy,Mora Toledo town-centre climate proxy,gas_comparator_proxy,39.683000,-3.767000,0,0.000000,0.00,"Mora comparator, population not included"

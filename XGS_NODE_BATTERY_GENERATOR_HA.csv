@@ -1,0 +1,11 @@
+site_id,IT_MW,normal_IT_plus_PUE_power_MW,attributed_total_battery_MWh,usable_BESS_MWh,full_IT_BESS_autonomy_hours_assumed,allocated_generator_MW_before_derate,allocated_generator_MW_after_20pct_derate,generator_power_adequate_for_IT_and_PUE_model,site_hot_spare_GPU_slots,protected_critical_GPU_equivalents,individual_node_backup_installation_UNVERIFIED
+cella,12.4292,13.920704,118.836632,95.069306,6.829346,23.958998,19.167199,True,907,605,True
+villarquemado,4.1446,4.641952,39.626871,31.701497,6.829346,7.989289,6.391431,True,302,202,True
+santa_eulalia,4.6184,5.172608,44.156913,35.32553,6.829346,8.902603,7.122083,True,334,224,True
+torremocha_group,1.9872,2.225664,18.999787,15.19983,6.829346,3.830602,3.064482,True,140,94,True
+villafranca,1.334,1.49408,12.754487,10.203589,6.829346,2.571469,2.057175,True,97,65,True
+monreal,11.8588,13.281856,113.382989,90.706391,6.829346,22.859474,18.287579,True,864,576,True
+torrijo,2.3046,2.581152,22.034475,17.62758,6.829346,4.442435,3.553948,True,162,108,True
+caminreal,2.7876,3.122112,26.652479,21.321983,6.829346,5.373484,4.298787,True,205,137,True
+fuentes_claras,1.9688,2.205056,18.823863,15.059091,6.829346,3.795134,3.036107,True,140,94,True
+calamocha,21.413,23.98256,204.731503,163.785203,6.829346,41.276513,33.02121,True,1566,1044,True

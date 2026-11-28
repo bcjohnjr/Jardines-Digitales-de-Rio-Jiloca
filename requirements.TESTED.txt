@@ -1,0 +1,4 @@
+numpy==2.3.5
+pandas==2.2.3
+# Versions exercised in the clean-room Linux reproduction.
+# Other supported versions can be used via requirements.txt.

@@ -1,0 +1,3 @@
+deployment_case,conceptual_total_dual_route_km,site_switches_and_optics_and_orchestration_CAPEX_eur,new_fiber_route_construction_CAPEX_eur,assumed_carrier_lease_eur_per_yr,annualised_CAPEX_eur_yr,annual_network_opex_excluding_lease_eur_yr,total_annual_incremental_network_cost_eur,power_double_counting,cost_quote_verified
+lease_existing_diverse_routes,317.550253,24000000.0,0.0,1270201.011853,2443350.012446,2030000.0,5743551.024299,32kW/site attributed to existing 12% other IT reserve; no extra modeled IT MW,False
+new_build_two_physically_diverse_routes,317.550253,24000000.0,22228517.70743,0.0,4706352.054825,2030000.0,6736352.054825,32kW/site attributed to existing 12% other IT reserve; no extra modeled IT MW,False

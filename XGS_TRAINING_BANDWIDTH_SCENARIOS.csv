@@ -1,0 +1,4 @@
+scenario,active_GPU_fraction,average_cross_site_Gbps_per_active_GPU,aggregate_cross_site_Gbps,normal_max_link_utilization,single_route_N_minus_one_max_utilization,whole_adjacent_corridor_cut_max_utilization,meets_normal_70pct_loading_target,meets_route_N_minus_one_70pct_target,min_800Gbps_interfaces_per_route_for_normal_70pct_target_assuming_same_routing,frontier_training_perf_not_measured
+checkpoint_sparse,0.1,0.25,786.6,0.024205,0.048411,0.04297,True,True,1,Yes; hypothetical per-GPU WAN traffic is not an NCCL benchmark
+federated_moderate,0.5,1.0,15732.0,0.484109,0.968218,0.859407,True,False,3,Yes; hypothetical per-GPU WAN traffic is not an NCCL benchmark
+frontier_dense_synchronous,1.0,5.0,157320.0,4.841091,9.682182,8.594067,False,False,28,Yes; hypothetical per-GPU WAN traffic is not an NCCL benchmark

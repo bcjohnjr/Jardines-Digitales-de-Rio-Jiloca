@@ -1,0 +1,11 @@
+span_id,from_node,to_node,municipality_straight_line_km_NOT_FIBRE_ROUTE,conceptual_diverse_route_A_km_NOT_SURVEYED,conceptual_diverse_route_B_km_NOT_SURVEYED,A_one_way_min_propagation_ms,B_one_way_min_propagation_ms,per_route_full_duplex_direction_Gbps,two_diverse_routes_aggregate_one_way_Gbps,nominal_800G_interfaces_per_ROUTE,caution
+S01,cella,villarquemado,7.641233,9.933603,12.608034,0.049668,0.06304,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S02,villarquemado,santa_eulalia,6.846083,8.899908,11.296037,0.0445,0.05648,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S03,santa_eulalia,torremocha_group,3.121488,4.057935,5.150456,0.02029,0.025752,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S04,torremocha_group,villafranca,12.246548,15.920512,20.206804,0.079603,0.101034,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S05,villafranca,monreal,10.613159,13.797107,17.511713,0.068986,0.087559,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S06,monreal,torrijo,4.172187,5.423843,6.884109,0.027119,0.034421,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S07,torrijo,caminreal,2.079202,2.702962,3.430683,0.013515,0.017153,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S08,caminreal,fuentes_claras,2.789679,3.626583,4.602971,0.018133,0.023015,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S09,fuentes_claras,calamocha,6.224472,8.091813,10.270378,0.040459,0.051352,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
+S10,calamocha,cella,51.910102,67.483133,85.651669,0.337416,0.428258,3200,6400,4,These routes and route diversity are assumed; no surveyed fibre rights-of-way
