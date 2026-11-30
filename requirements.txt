@@ -1,6 +1,9 @@
-# Reproduced on Python 3.13 with NumPy 2.3.5 and pandas 2.2.3.
-# Windows Python 3.14: allow versions with precompiled cp314 wheels.
-numpy==2.3.5; python_version < "3.14"
-pandas==2.2.3; python_version < "3.14"
-numpy>=2.3.5,<3; python_version >= "3.14"
-pandas>=2.3,<4; python_version >= "3.14"
+numpy>=1.26,<3
+pandas>=2.0,<4
+matplotlib>=3.7,<4
+pillow>=10,<12
+requests>=2.31,<3
+
+numba>=0.60,<1
+
+scipy>=1.11,<2

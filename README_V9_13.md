@@ -1,0 +1,1 @@
+Run `python community_benefits_v9_13.py` from Model_and_Data to reproduce community carbon, resident value, staffing and tourism scenarios. Assumptions are embedded in the script and CSVs. No change to physical or base financial dispatch. Run V9.12 observed-price collector separately. SHA256_V9_13.csv is the current manifest.
