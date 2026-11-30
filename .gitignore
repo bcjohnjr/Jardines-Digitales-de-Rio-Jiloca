@@ -1,4 +1,5 @@
+AEMET_API_KEY.txt
+raw/
+output/
 __pycache__/
-*.pyc
-wind_validation/raw/
-wind_validation/output/
+*.tmp
