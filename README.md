@@ -1,104 +1,50 @@
-# Jiloca Digital Gardens — integrated 10-site energy / carbon research model
+# CURRENT RELEASE: V9.7
+Use README_V9_7.md and RUN_V9_7_WINDOWS.bat for the current commercial occupancy model. The remainder of this README describes archived engineering workflow and legacy financial assumptions.
 
-**Public research code, not an installed or permitted infrastructure project.**
+# Jiloca ten-site model V9.1 — reproducible scenario study
 
-This repository bundle restores the original weather-driven 10-site dispatch, heat,
-agricultural and carbon model prepared for a submission to *Energy & Environment*.
-It is based on the integrated code recovered from the earlier **Jiloca Model Builder**
-work, **not** a new synthetic weather replacement.
+## Scope and caution
+This is a forward-looking research simulation, NOT a measured data-centre deployment, siting consent, or greenhouse-gas inventory. The 64.8462 MW network is a population-weighted IT *target*, not installed IT. Site-specific rack rounding yields 485 × 135 kW rated racks with 65.475 MW nameplate. The proposed DC Malpica AI 300 MW in Mora, Toledo is the named prospective gas-SOFC comparison; models compare an equivalent 64.8462 MW IT service, not an entire 300 MW campus.
 
-## Run
+## Run (Windows or Linux)
+- `RUN_V9_FULL_WINDOWS.bat` or `python -m pip install -r requirements.txt && python run_v9_comparators.py && python verify_v9_results.py && python make_v9_figures.py`
+- `VERIFY_SHIPPED_WINDOWS.bat` checks supplied V9_RESULTS without rerunning 16-year dispatch.
+- `RUN_INDEPENDENT_WIND_DOWNLOAD.bat` starts NASA POWER and optional AEMET wind collection. It does NOT silently overwrite the original weather file.
 
-On Windows 11 / Python 3.11–3.14, extract the package contents directly to the
-repository root and run `RUN_INTEGRATED_JOURNAL_REPRODUCTION.bat`, or:
+## Inputs
+The *original* 140,256-hour 2010–2025 UTC `weather_hourly_ALL_sites.csv.gz` is included unchanged. The CHΕ `TEM_AG` file contains 411 observed environmental temperature samples. `assumptions.json` defines an unapproved 555 MW wind and 660 MW PV fleet, 200 MW grid import/export limits, a 620 MWh battery, ten settlements, population of 14,097 and 2,100 assumed cattle. The original 105 kg CH4/head-year factor is for a high-emission herd scenario, not an audited local cattle inventory.
 
-```bash
-python -m pip install -r requirements.txt matplotlib
-python -u jiloca_circular_model.py
-python -u b300_surcharge_certification.py
-python -u triple_comparison_households.py
-python -u asparagopsis_sensitivity.py
-python -u audit_integrated_results.py
-python -u make_integrated_journal_figures.py
-```
+## Wind resource
+Two wind cases: `unadjusted_ERA5` (original, with 8.49% 16-yr wind CF), and `regional_REE_2024_anchor_sensitivity`, a 1.466× wind-speed **sensitivity** calibrated to the Aragón-wide 2024 fleet average ~23.05%. REE 2024: 11,458 GWh wind generation, 5,659 MW wind installed. **Never label this as a locally measured correction.** The extra wind produces substantial curtailment and exports; site anemometry, terrain, turbine curves and grid access remain unresolved.
 
-The 2010–2025 Open-Meteo/ECMWF ERA5-Seamless weather archive is included as
-`weather_hourly_ALL_sites.csv.gz` (10 sites plus a separately labelled comparison
-proxy; daily meteorological variables are reanalysis, **not** river-temperature
-sensor data). `WEATHER_PROVENANCE_ORIGINAL.json` records source URLs and units.
+## Carbon boundary
+- `Mora_gas_SOFC_with_rooftop_PV`: proposed gas reference, fixed equivalent IT and rooftop PV.
+- `Spanish_grid_with_matched_rooftop_PV`: matched IT/PV, grid factor sensitivity.
+- `Spanish_grid_without_rooftop_PV`: supplemental grid-only comparator.
+- `physically_consistent_gross_reduction_tCO2e`: all generation lifecycle charged, no export credit.
+- `site_consumption_allocated_reduction_tCO2e`: **alternative allocation** of renewable lifecycle to locally retained MWh, not a physical whole-project inventory.
+- `export_credit_reduction_tCO2e_CONSEQUENTIAL_SENSITIVITY`: gross plus hypothetical marginal grid-displacement value of exports, **not an additional addable benefit**.
+The original `grid_average_tCO2e_per_MWh_scenario=0.139` remains an assumption, and the 0.258 factor is a different-method 2025 consumer electricity-mix labeling figure, not a directly comparable lifecycle inventory coefficient. Do not call either a measured lifecycle factor.
 
-The file `CHE_JILOCA_WATER_TEMPERATURES_411.csv` contains the separate **411
-observed river/groundwater sample readings** from CHE (359 surface, 52 groundwater).
-The CHE sample records are for ecological/water-boundary context and are **not
-used as the 45°C GPU coolant inlet**. The seasonal water-temperature module is
-supplied separately with the journal/reproducibility package.
+## Research limits
+No per-node AC grid power-flow, N-1 grid reliability study, formal interconnection, site permits or logged renewable actual output. The 2,100-cattle Asparagopsis scenario is conditional and not EU feed-authorized for ordinary routine use. Source assumptions about PUE, PV and SOFC emissions, farm returns and heat grades require external audit.
 
-## Key scenario parameters and outputs
+## Sources
+- REE 2024 wind generation https://www.sistemaelectrico-ree.es/es/2024/informe-de-energias-renovables/viento/generacion-viento
+- REE wind installed https://www.sistemaelectrico-ree.es/es/2024/informe-del-sistema-electrico/potencia-instalada
+- SEC non-binding gas complex https://www.sec.gov/Archives/edgar/data/1652958/000168316826005143/edgemode_ex1001.htm
+- NASA POWER wind https://power.larc.nasa.gov/docs/services/api/temporal/hourly/
 
-- 10 nodes, **14,097 provisional residents**, **4.6 kW IT per resident**,
-  **64.8462 MW** planned IT. Municipality estimates must be independently verified.
-  A different prior population input contains 14,108 people, an 11-person
-  discrepancy concentrated in the Caminreal working estimate (606 vs 617).
-  The current source case deliberately retains the later 14,097-person input.
-- 660 MW PV, 555 MW wind, 620 MWh batteries, 200 MW notional grid import/export,
-  125 MW fuel-limited backup, 48 synthetic outage hours per year. No permissions,
-  AC power flow or grid-hosting capacity established.
-- Liquid-cooled GPUs; 437 GB300 NVL72 racks in financing model at 132 kW
-  allocated rack power, **not** 437 × 148 kW. 437 × manufacturer 135 kW TDP
-  is **58.995 MW**; total planning IT includes capacity outside that rack subtotal.
-- Approximately 45°C direct secondary hot-water preheat plus **an electric
-  resistance booster to 60°C sanitary storage** (4.124 GWh/year additional
-  hourly electricity, modelled at 98% efficiency). No central heat pump.
-- Asparagopsis: 2,100 assumed cattle, 105 kg CH4/head-year, 0.06 kg dry
-  feed/head-day, 75% scenario efficacy; **full no-seaweed re-dispatch**, explicit
-  cultivation/pumping load and the manure/biogas pathway.
-- All unused digester gas is assumed flared at 99% CH4 destruction in addition
-  to upstream digester leakage; this is a **screening assumption**, not proof of
-  equipment approval. Historical model omitted this disposition.
-- Two competing land-use cases: `COMMUNITY_FIRST` and
-  `COMMERCIAL_GREENHOUSE_EXPANSION`. The commercial expansion carries a
-  **37.84 GWh/year unserved heat** constraint.
+## GitHub
+Git's command-line client or GitHub Desktop is recommended. `weather_hourly_ALL_sites.csv.gz` is about 43 MB: above the GitHub *browser upload* per-file limit but below the standard 100-MB Git limit. Use a normal `git add / git commit / git push` rather than website drag-and-drop for this file. Keep weather licensing/provenance notes.
 
-Auditable outputs:
 
-- `COMMUNITY_FIRST_ANNUAL_GRID_BACKUP.csv` and
-  `COMMUNITY_FIRST_ANNUAL_CO2e_LEDGER.csv`
-- `COMMERCIAL_GREENHOUSE_EXPANSION_ANNUAL_GRID_BACKUP.csv` and
-  `COMMERCIAL_GREENHOUSE_EXPANSION_ANNUAL_CO2e_LEDGER.csv`
-- `ASPARAGOPSIS_EFFICACY_FULL_DISPATCH_SENSITIVITY.csv`, the full no-feed case
-- `AUDITED_SCENARIO_RESULTS_2010_2025.csv`, `AUDITED_CARBON_LEDGER_COMPONENTS.csv`
-- `INTEGRATED_REPRODUCIBILITY_AUDIT.json`, `Figure_*.tiff`
+## V9.2: jointly reported IT and local-community emissions
 
-## Interpretation and caveats
+Run `python community_carbon_attribution_v9_2.py` after `python run_v9_comparators.py`, followed by `python verify_v9_2_attribution.py`. These produce `V9_RESULTS/V9_2_IT_COMMUNITY_CARBON_ANNUAL.csv` (128 rows), `V9_2_IT_COMMUNITY_CARBON_SUMMARY.csv`, and the detailed community-source and attribution-method records. `RUN_V9_FULL_WINDOWS.bat` executes all steps.
 
-A complete **reproducible scenario model** is now available. The project is **not
-validated** as an engineering development or audited community carbon inventory.
-The model treats ten sites as an idealized shared electricity bus: site-specific
-power flows, firm interconnections, water rights, farm yields, cattle participation,
-feed safety/authorization, vendor heat exchangers and full cradle-to-grave
-construction emissions remain to be established. The gas SOFC comparator is a
-matched nominal electric service proxy, not a measured operating campus or a
-verified match in GPU training throughput.
+The **headline** remains the selected-sector **combined** production-boundary difference, including both matched IT operations and local rural services. The community component is **already in that total**, and must not be added again. Direct and shared lifecycle costs are allocated to IT/community activities by electricity-load share plus explicit rural-incremental charges. This is a declared accounting *attribution*, not a standalone causal experiment, site observation, or forecast of verified municipal reductions. Export displacement is excluded from the headline. All 2010–2025 original weather inputs are unchanged.
 
-The approximately 82.4% avoided fraction is **conditional on the selected-sector
-comparator**; it is not the fraction of total territorial emissions reduced.
-No free-food substitution or grid-export displacement credit is counted.
-Asparagopsis may NOT be used as marketed EU cattle feed without a lawful product
-and use authorization; a modelled efficacy is not a measured farm result.
 
-## GitHub instructions
-
-Upload all files to the repository root at:
-`https://github.com/bcjohnjr/Jardines-Digitales-de-Rio-Jiloca`.
-The hourly compressed archive is roughly 43 MB, below GitHub's 100 MB per-file hard
-limit; check any web-upload limits and use a local Git client if necessary.
-
-For blind peer review, **do not** upload identifying title pages, local usernames,
-private data or unrelated project history into anonymous reviewer supplements.
-The public GitHub repository does identify its owner; disclose an author-linked
-preprint/repository to the journal under its review policy.
-
-The predecessor research code also includes optional orbital and hollow-core
-sensitivity files; they are retained for transparency but excluded from the
-new article's demonstrated results. Old generated Word manuscripts are not
-submission files for the new article.
+## V9.3 Lifetime power economics and GPU community surcharge
+Run `RUN_V9_3_FULL_WINDOWS.bat`, or after the 2010–2025 model is reproduced run `python lifecycle_economics_v9_3.py && python make_v9_3_economic_figures.py && python tests/test_economics_v9_3.py`. See `README_V9_3_FINANCE.md` for exact pricing, 25-year cash-flow, PVT sensitivity and data limitations. Hourly prices are hypothetical unless the user supplies a complete timestamp-aligned OMIE file.

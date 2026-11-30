@@ -1,0 +1,10 @@
+from pathlib import Path
+import pandas as pd, numpy as np, json
+import jiloca_circular_model as b
+import run_v9_comparators as v
+from community_carbon_attribution_v9_2 import RURAL_DIRECT
+R=Path(__file__).resolve().parent; O=R/'V9_6_RESULTS';O.mkdir(exist_ok=True)
+s=b.input_sites(); dates,w=b.weather_arrays(s); p,_=b.renewable_profiles(s,w); b.P['renewables']['wind_MW']=200.; mul=json.loads((R/'V9_RESULTS/V9_ASSUMPTIONS_AND_STATUS.json').read_text())['regional_proxy_speed_factor']; wind=v.wind_with_multiplier(s,w,mul); feed=b.annual_feedstocks(s); load,thermal,cooling=b.thermal_and_load(s,dates,w,False); cool,extra=b.run_cooling(s,dates,w,cooling,pv_mwp=b.P['renewables']['solar_MW']); d=b.network_dispatch(dates,load+extra,p,wind,feed); cmp,attr,orig=v.comparable_ledgers(s,dates,p,wind,d,thermal,feed,False,cool)
+old=pd.read_csv(R/'V9_4_ECONOMICS/regionalproxy_200MW_COMPARATOR_CARBON.csv'); assert np.allclose(old.gross_project_tCO2e,cmp.gross_project_tCO2e,atol=1e-6)
+x=cmp[np.isclose(cmp.grid_factor_tCO2e_per_MWh,.139)&~cmp.comparator.str.contains('without')].merge(d[['year','load']],on='year').merge(orig[['year']+RURAL_DIRECT],on='year'); x['rural_direct']=x[RURAL_DIRECT].sum(axis=1); x['IT_share']=x.comparator_compute_electricity_MWh/x.load; x['IT_project']=(x.gross_project_tCO2e-x.rural_direct)*x.IT_share; x['rural_project']=x.gross_project_tCO2e-x.IT_project; x['rural_net']=x.other_avoided_sector_tCO2e-x.rural_project; x['IT_net']=x.comparator_annual_reference_tCO2e-x.other_avoided_sector_tCO2e-x.IT_project; assert np.allclose(x.IT_net+x.rural_net,x.physically_consistent_gross_reduction_tCO2e); x.to_csv(O/'central_carbon_allocation.csv',index=False); print(x.groupby('comparator')[['IT_net','rural_net','IT_share']].mean()); print('MATCHED CENTRAL LEDGER')
+f=pd.read_csv(R/'V9_4_ECONOMICS/FINANCE_SCENARIOS.csv');f=f[f.design.eq('regionalproxy_200MW')].copy();f['central_rural_net_tCO2e_year']=x.rural_net.mean();f['community_nonpower_cost_per_tCO2e_eur']=f.community_nonpower_cost_annual_eur/f.central_rural_net_tCO2e_year;f.to_csv(O/'central_finance_reconciled.csv',index=False)
